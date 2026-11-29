@@ -14393,3 +14393,375 @@ I1_2026-11-30_Lecce_Atalanta,2026-11-30,Lecce,Atalanta,dc-xi0020-reg002-norho+so
 I1_2026-11-30_Lecce_Atalanta,2026-11-30,Lecce,Atalanta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.605187,live,2026-11-23,2026-11-27T09:22:07+00:00
 I1_2026-11-30_Lecce_Atalanta,2026-11-30,Lecce,Atalanta,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.421860,live,2026-11-23,2026-11-27T09:22:07+00:00
 I1_2026-11-30_Lecce_Atalanta,2026-11-30,Lecce,Atalanta,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.578140,live,2026-11-23,2026-11-27T09:22:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-rho+recal1000,1X2,H,0.477194,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-rho+recal1000,1X2,D,0.283841,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-rho+recal1000,1X2,A,0.238965,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,H,0.406818,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,D,0.246167,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,A,0.347015,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,H,0.215644,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,D,0.267571,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,A,0.516785,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,H,0.610009,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,D,0.224768,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,A,0.165223,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,H,0.531617,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,D,0.235203,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,A,0.233180,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-rho+recal1000,1X2,H,0.375567,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-rho+recal1000,1X2,D,0.346581,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-rho+recal1000,1X2,A,0.277851,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,H,0.668862,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,D,0.207910,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,A,0.123228,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-rho+recal1000,1X2,H,0.670956,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-rho+recal1000,1X2,D,0.196930,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-rho+recal1000,1X2,A,0.132114,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-rho+recal1000,1X2,H,0.418710,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-rho+recal1000,1X2,D,0.253213,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-rho+recal1000,1X2,A,0.328077,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,H,0.466684,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,D,0.254759,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,A,0.278558,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-rho+recal1000,1X2,H,0.678137,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-rho+recal1000,1X2,D,0.151953,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-rho+recal1000,1X2,A,0.169910,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-rho+recal1000,1X2,H,0.202400,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-rho+recal1000,1X2,D,0.205763,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-rho+recal1000,1X2,A,0.591837,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.735037,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.264963,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.530198,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.469802,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.339979,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.660021,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.774283,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.225717,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.577638,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.422362,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.390200,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.609800,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.677194,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.322806,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.468042,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.531958,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.281450,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.718550,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.778643,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.221357,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.583222,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.416778,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.396457,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.603543,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.535960,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.464040,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.345620,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.654380,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.187892,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.812108,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.703301,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.296699,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.495071,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.504929,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.305943,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.694057,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.725193,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.274807,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.519017,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.480983,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.328867,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.671133,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.656047,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.343953,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.447269,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.552731,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.263591,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.736409,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.758894,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.241106,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.558455,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.441545,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.369273,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.630727,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.724083,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.275917,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU25,OVER,0.664569,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU25,UNDER,0.335431,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.517773,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.482227,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU35,OVER,0.468998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU35,UNDER,0.531002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.327647,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.672353,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU45,OVER,0.286480,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TARJETAS_OU45,UNDER,0.713520,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.749409,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.250591,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU25,OVER,0.845440,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU25,UNDER,0.154560,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.580967,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.419033,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU35,OVER,0.705268,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU35,UNDER,0.294732,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.398382,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.601618,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU45,OVER,0.537480,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TARJETAS_OU45,UNDER,0.462520,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.821784,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.178216,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU25,OVER,0.845440,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU25,UNDER,0.154560,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.663620,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.336380,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU35,OVER,0.705268,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU35,UNDER,0.294732,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.481191,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.518809,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU45,OVER,0.537480,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TARJETAS_OU45,UNDER,0.462520,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.485650,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.514350,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.546560,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.453440,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.487607,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.512393,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.585256,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.414744,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.631654,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.368346,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.390096,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.609904,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.513497,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.486503,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.550213,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.449787,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.602531,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.397469,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.489380,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.510620,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,GOLES_OU25,OVER,0.540793,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,GOLES_OU25,UNDER,0.459207,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.619903,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.380097,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,GOLES_OU25,OVER,0.485495,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,GOLES_OU25,UNDER,0.514505,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.567410,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.432590,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,GOLES_OU25,OVER,0.485495,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,GOLES_OU25,UNDER,0.514505,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.627253,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.372747,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.492000,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.508000,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.365333,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.634667,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.650216,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.349784,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.521015,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.478985,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.393469,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.606531,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.533798,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.466202,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.383462,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.616538,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.268391,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.731609,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.687399,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.312601,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.570205,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.429795,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.443404,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.556596,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.591729,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.408271,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.449002,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.550998,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.325372,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.674628,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Coventry_Ipswich,2026-12-02,Coventry,Ipswich,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.550019,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.449981,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.401261,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.598739,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.283395,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.716605,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.610510,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.389490,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.471458,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.528542,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.345985,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.654015,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.647653,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.352347,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.517727,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.482273,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.390233,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.609767,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.714972,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.285028,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.608631,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.391369,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.484478,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.515522,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.593315,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.406685,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.639860,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.360140,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.450874,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.549126,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506061,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493939,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.327069,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.672931,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378322,live,2026-11-23,2026-11-29T01:49:07+00:00
+E0_2026-12-02_Tottenham_Fulham,2026-12-02,Tottenham,Fulham,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621678,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.679033,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.320967,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581109,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418891,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.576284,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.423716,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451149,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548851,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.456394,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.543606,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336041,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663959,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.686539,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.313461,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581109,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418891,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.586797,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.413203,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451149,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548851,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.467729,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.532271,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336041,live,2026-11-23,2026-11-29T01:49:07+00:00
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663959,live,2026-11-23,2026-11-29T01:49:07+00:00
