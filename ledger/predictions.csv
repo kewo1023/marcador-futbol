@@ -14889,3 +14889,871 @@ F1_2026-12-04_Toulouse_Paris-SG,2026-12-04,Toulouse,Paris SG,dc-xi0020-reg002-no
 F1_2026-12-04_Toulouse_Paris-SG,2026-12-04,Toulouse,Paris SG,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.553978,live,2026-11-29,2026-12-01T03:28:34+00:00
 F1_2026-12-04_Toulouse_Paris-SG,2026-12-04,Toulouse,Paris SG,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-01T03:28:34+00:00
 F1_2026-12-04_Toulouse_Paris-SG,2026-12-04,Toulouse,Paris SG,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-01T03:28:34+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,H,0.576473,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,D,0.238631,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-rho+recal1000,1X2,A,0.184896,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-rho+recal1000,1X2,H,0.474288,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-rho+recal1000,1X2,D,0.266716,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-rho+recal1000,1X2,A,0.258996,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-rho+recal1000,1X2,H,0.251624,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-rho+recal1000,1X2,D,0.250097,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-rho+recal1000,1X2,A,0.498279,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-rho+recal1000,1X2,H,0.318033,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-rho+recal1000,1X2,D,0.234641,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-rho+recal1000,1X2,A,0.447326,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,H,0.381867,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,D,0.307840,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-rho+recal1000,1X2,A,0.310293,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,H,0.658132,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,D,0.203385,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-rho+recal1000,1X2,A,0.138483,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-rho+recal1000,1X2,H,0.657253,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-rho+recal1000,1X2,D,0.196119,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-rho+recal1000,1X2,A,0.146629,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,H,0.518199,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,D,0.280974,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-rho+recal1000,1X2,A,0.200827,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,H,0.338644,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,D,0.273044,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-rho+recal1000,1X2,A,0.388312,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,H,0.215937,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,D,0.241823,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-rho+recal1000,1X2,A,0.542240,live,2026-11-29,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-rho+recal1000,1X2,H,0.849996,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-rho+recal1000,1X2,D,0.094729,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-rho+recal1000,1X2,A,0.055275,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-rho+recal1000,1X2,H,0.447614,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-rho+recal1000,1X2,D,0.226763,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-rho+recal1000,1X2,A,0.325623,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-rho+recal1000,1X2,H,0.497050,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-rho+recal1000,1X2,D,0.263543,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-rho+recal1000,1X2,A,0.239406,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-rho+recal1000,1X2,H,0.618052,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-rho+recal1000,1X2,D,0.190216,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-rho+recal1000,1X2,A,0.191732,live,2026-11-30,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-rho+recal1000,1X2,H,0.492097,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-rho+recal1000,1X2,D,0.251222,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-rho+recal1000,1X2,A,0.256681,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-rho+recal1000,1X2,H,0.532288,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-rho+recal1000,1X2,D,0.226215,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-rho+recal1000,1X2,A,0.241497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-rho+recal1000,1X2,H,0.535137,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-rho+recal1000,1X2,D,0.217888,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-rho+recal1000,1X2,A,0.246975,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-rho+recal1000,1X2,H,0.767414,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-rho+recal1000,1X2,D,0.137949,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-rho+recal1000,1X2,A,0.094637,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-rho+recal1000,1X2,H,0.661164,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-rho+recal1000,1X2,D,0.185880,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-rho+recal1000,1X2,A,0.152956,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-rho+recal1000,1X2,H,0.372438,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-rho+recal1000,1X2,D,0.330383,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-rho+recal1000,1X2,A,0.297180,live,2026-11-29,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-rho+recal1000,1X2,H,0.189225,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-rho+recal1000,1X2,D,0.154450,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-rho+recal1000,1X2,A,0.656325,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-rho+recal1000,1X2,H,0.121271,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-rho+recal1000,1X2,D,0.187220,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-rho+recal1000,1X2,A,0.691509,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-rho+recal1000,1X2,H,0.712808,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-rho+recal1000,1X2,D,0.187980,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-rho+recal1000,1X2,A,0.099212,live,2026-11-30,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-rho+recal1000,1X2,H,0.714589,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-rho+recal1000,1X2,D,0.177026,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-rho+recal1000,1X2,A,0.108385,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-rho+recal1000,1X2,H,0.604797,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-rho+recal1000,1X2,D,0.250028,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-rho+recal1000,1X2,A,0.145174,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-rho+recal1000,1X2,H,0.733664,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-rho+recal1000,1X2,D,0.174526,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-rho+recal1000,1X2,A,0.091811,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-rho+recal1000,1X2,H,0.614240,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-rho+recal1000,1X2,D,0.203409,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-rho+recal1000,1X2,A,0.182351,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-rho+recal1000,1X2,H,0.546447,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-rho+recal1000,1X2,D,0.239213,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-rho+recal1000,1X2,A,0.214340,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.747072,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.252928,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.544352,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.455648,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.354404,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.645596,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.767440,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.232560,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.569112,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.430888,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.380747,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.619253,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.678364,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.321636,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.469362,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.530638,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.282634,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.717366,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.781653,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.218347,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.587211,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.412789,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.400916,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.599084,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.632890,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.367110,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.425744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.574256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.245996,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.754004,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.691173,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.308827,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.482455,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.517545,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.294344,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.705656,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.507563,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.492437,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.325389,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.674611,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.175257,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.824743,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.782273,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.217727,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.588018,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.411982,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.401834,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.598166,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.734648,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.265352,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.529869,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.470131,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.339631,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.660369,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.745570,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.254430,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU25,OVER,0.665116,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU25,UNDER,0.334884,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.542577,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.457423,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU35,OVER,0.469767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU35,UNDER,0.530233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.352568,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.647432,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU45,OVER,0.287209,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TARJETAS_OU45,UNDER,0.712791,live,2026-11-29,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.748877,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.251123,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU25,OVER,0.845798,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU25,UNDER,0.154202,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.580478,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.419522,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU35,OVER,0.705719,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU35,UNDER,0.294281,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.397920,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.602080,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU45,OVER,0.537856,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TARJETAS_OU45,UNDER,0.462144,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.831827,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.168173,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU25,OVER,0.845798,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU25,UNDER,0.154202,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.676386,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.323614,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU35,OVER,0.705719,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU35,UNDER,0.294281,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.495292,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.504708,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU45,OVER,0.537856,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TARJETAS_OU45,UNDER,0.462144,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.826083,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.173917,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU25,OVER,0.845798,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU25,UNDER,0.154202,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.669068,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.330932,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU35,OVER,0.705719,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU35,UNDER,0.294281,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.487134,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.512866,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU45,OVER,0.537856,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TARJETAS_OU45,UNDER,0.462144,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.850074,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.149926,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU25,OVER,0.845798,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU25,UNDER,0.154202,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.700450,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.299550,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU35,OVER,0.705719,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU35,UNDER,0.294281,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.523066,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.476934,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU45,OVER,0.537856,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TARJETAS_OU45,UNDER,0.462144,live,2026-11-30,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.771614,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.228386,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.576727,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.423273,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.387997,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.612003,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.717915,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.282085,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.515653,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.484347,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.327131,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.672869,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.685229,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.314771,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.482059,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.517941,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.296906,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.703094,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.802134,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.197866,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.615384,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.384616,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.430866,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.569134,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.737377,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.262623,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.536878,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.463122,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.347390,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.652610,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.793355,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.206645,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU25,OVER,0.713337,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU25,UNDER,0.286663,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.603927,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.396073,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU35,OVER,0.520497,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU35,UNDER,0.479503,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.417780,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.582220,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU45,OVER,0.339492,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TARJETAS_OU45,UNDER,0.660508,live,2026-11-29,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.695920,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.304080,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU25,OVER,0.816705,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU25,UNDER,0.183295,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.514956,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.485044,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU35,OVER,0.651972,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU35,UNDER,0.348028,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.324267,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.675733,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU45,OVER,0.449652,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TARJETAS_OU45,UNDER,0.550348,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.779017,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.220983,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU25,OVER,0.816705,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU25,UNDER,0.183295,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.601482,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.398518,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU35,OVER,0.651972,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU35,UNDER,0.348028,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.403334,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.596666,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU45,OVER,0.449652,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TARJETAS_OU45,UNDER,0.550348,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.668985,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.331015,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU25,OVER,0.816705,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU25,UNDER,0.183295,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.490147,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.509853,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU35,OVER,0.651972,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU35,UNDER,0.348028,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.304267,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.695733,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU45,OVER,0.449652,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TARJETAS_OU45,UNDER,0.550348,live,2026-11-30,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.732589,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.267411,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU25,OVER,0.729566,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU25,UNDER,0.270434,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.526908,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.473092,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU35,OVER,0.522200,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU35,UNDER,0.477800,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.328758,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.671242,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU45,OVER,0.318618,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TARJETAS_OU45,UNDER,0.681382,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.760147,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.239853,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU25,OVER,0.729566,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU25,UNDER,0.270434,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.557972,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.442028,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU35,OVER,0.522200,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU35,UNDER,0.477800,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.359410,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.640590,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU45,OVER,0.318618,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TARJETAS_OU45,UNDER,0.681382,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.619833,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.380167,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU25,OVER,0.729566,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU25,UNDER,0.270434,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.418145,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.581855,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU35,OVER,0.522200,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU35,UNDER,0.477800,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.236497,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.763503,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU45,OVER,0.318618,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TARJETAS_OU45,UNDER,0.681382,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.799798,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.200202,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU25,OVER,0.729566,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU25,UNDER,0.270434,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.606642,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.393358,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU35,OVER,0.522200,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU35,UNDER,0.477800,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.411729,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.588271,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU45,OVER,0.318618,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TARJETAS_OU45,UNDER,0.681382,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.686978,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.313022,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU25,OVER,0.729566,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU25,UNDER,0.270434,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.479660,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.520340,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU35,OVER,0.522200,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU35,UNDER,0.477800,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.285895,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.714105,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU45,OVER,0.318618,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TARJETAS_OU45,UNDER,0.681382,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.565512,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.434488,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.466768,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.533232,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.570336,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.429664,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.603034,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.396966,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.419557,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.580443,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.581507,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.418493,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.627761,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.372239,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.484869,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.515131,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.499357,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.500643,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.489592,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.510408,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,GOLES_OU25,OVER,0.541163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,GOLES_OU25,UNDER,0.458837,live,2026-11-29,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.657444,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.342556,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,GOLES_OU25,OVER,0.485992,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,GOLES_OU25,UNDER,0.514008,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.650965,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.349035,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,GOLES_OU25,OVER,0.485992,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,GOLES_OU25,UNDER,0.514008,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.467952,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.532048,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,GOLES_OU25,OVER,0.485992,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,GOLES_OU25,UNDER,0.514008,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.617127,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.382873,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,GOLES_OU25,OVER,0.485992,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,GOLES_OU25,UNDER,0.514008,live,2026-11-30,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.584621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.415379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.640108,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.359892,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.632073,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.367927,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.687597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.312403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.659327,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.340673,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.486753,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.513247,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,GOLES_OU25,OVER,0.597403,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,GOLES_OU25,UNDER,0.402597,live,2026-11-29,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.711041,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.288959,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,GOLES_OU25,OVER,0.523666,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,GOLES_OU25,UNDER,0.476334,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.554576,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.445424,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,GOLES_OU25,OVER,0.523666,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,GOLES_OU25,UNDER,0.476334,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.462132,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.537868,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,GOLES_OU25,OVER,0.523666,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,GOLES_OU25,UNDER,0.476334,live,2026-11-30,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.564897,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.435103,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,GOLES_OU25,OVER,0.511980,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,GOLES_OU25,UNDER,0.488020,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.453317,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.546683,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,GOLES_OU25,OVER,0.511980,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,GOLES_OU25,UNDER,0.488020,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.568877,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.431123,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,GOLES_OU25,OVER,0.511980,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,GOLES_OU25,UNDER,0.488020,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.566135,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.433865,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,GOLES_OU25,OVER,0.511980,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,GOLES_OU25,UNDER,0.488020,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.528555,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.471445,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,GOLES_OU25,OVER,0.511980,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,GOLES_OU25,UNDER,0.488020,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.652627,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.347373,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.523738,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.476262,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.395652,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.604348,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Aston-Villa_Crystal-Palace,2026-12-05,Aston Villa,Crystal Palace,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.666513,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.333487,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.541848,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.458152,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.413755,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.586245,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Bournemouth_Hull,2026-12-05,Bournemouth,Hull,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.649299,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.350701,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.519455,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.480545,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.391426,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.608574,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Brentford_Man-City,2026-12-05,Brentford,Man City,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.707375,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.292625,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.597509,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.402491,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.471880,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.528120,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Chelsea_Liverpool,2026-12-05,Chelsea,Liverpool,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.567343,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.432657,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.420363,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.579637,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.299436,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.700564,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Everton_Fulham,2026-12-05,Everton,Fulham,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.649882,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.350118,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.520203,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.479797,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.392163,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.607837,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Leeds_Ipswich,2026-12-05,Leeds,Ipswich,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.680457,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.319543,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.560430,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.439570,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.432736,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.567264,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Man-United_Coventry,2026-12-05,Man United,Coventry,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.565359,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.434641,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.418108,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.581892,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.297470,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.702530,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Newcastle_Sunderland,2026-12-05,Newcastle,Sunderland,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.590385,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.409615,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.447035,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.552965,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.323120,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.676880,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Nott'm-Forest_Brighton,2026-12-05,Nott'm Forest,Brighton,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.518424,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.481576,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.640233,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.359767,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.366630,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.633370,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.506744,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.493256,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.254125,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.745875,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.378605,live,2026-11-29,2026-12-02T22:18:43+00:00
+E0_2026-12-05_Tottenham_Arsenal,2026-12-05,Tottenham,Arsenal,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.621395,live,2026-11-29,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.690590,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.309410,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581616,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418384,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.592338,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.407662,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451725,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548275,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.473536,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.526464,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336189,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Barcelona_Celta,2026-12-05,Barcelona,Celta,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663811,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.749977,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.250023,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581616,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418384,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.681430,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.318570,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451725,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548275,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.576464,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.423536,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336189,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Santander_La-Coruna,2026-12-05,Santander,La Coruna,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663811,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.663517,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.336483,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581616,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418384,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.554781,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.445219,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451725,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548275,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.433422,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.566578,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336189,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Vallecano_Levante,2026-12-05,Vallecano,Levante,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663811,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.646481,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.353519,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581616,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418384,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.531971,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.468029,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451725,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548275,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.409900,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.590100,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336189,live,2026-11-30,2026-12-02T22:18:43+00:00
+SP1_2026-12-05_Villarreal_Sociedad,2026-12-05,Villarreal,Sociedad,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663811,live,2026-11-30,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.721739,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.278261,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.605614,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.394386,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.484438,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.515562,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Augsburg_FC-Koln,2026-12-05,Augsburg,FC Koln,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.742465,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.257535,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.634472,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.365528,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.515442,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.484558,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Ein-Frankfurt_Werder-Bremen,2026-12-05,Ein Frankfurt,Werder Bremen,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.660517,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.339483,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.525604,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.474396,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.403645,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.596355,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Freiburg_Hoffenheim,2026-12-05,Freiburg,Hoffenheim,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.817667,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.182333,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.749013,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.250987,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.650156,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.349844,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Leverkusen_M'gladbach,2026-12-05,Leverkusen,M'gladbach,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.774397,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.225603,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.681006,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.318994,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.567746,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.432254,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_RB-Leipzig_Mainz,2026-12-05,RB Leipzig,Mainz,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.628256,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.371744,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.710450,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.289550,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.486233,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.513767,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.587471,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.412529,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.366502,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.633498,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.467379,live,2026-11-29,2026-12-02T22:18:43+00:00
+D1_2026-12-05_Union-Berlin_Hamburg,2026-12-05,Union Berlin,Hamburg,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.532621,live,2026-11-29,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.800880,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.199120,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.668445,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.331555,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.735684,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.264316,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.546404,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.453596,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.633955,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.366045,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.422042,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Frosinone_Inter,2026-12-05,Frosinone,Inter,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.577958,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.673501,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.326499,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.668445,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.331555,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.549487,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.450513,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.546404,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.453596,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.423885,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.576115,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.422042,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Monza_Como,2026-12-05,Monza,Como,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.577958,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.619209,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.380791,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.668445,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.331555,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.481306,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.518694,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.546404,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.453596,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.357982,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.642018,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.422042,live,2026-11-30,2026-12-02T22:18:43+00:00
+I1_2026-12-05_Napoli_Lecce,2026-12-05,Napoli,Lecce,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.577958,live,2026-11-30,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.677001,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.322999,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.609485,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.390515,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.569997,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.430003,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.486882,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.513118,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.447391,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.552609,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lens_Le-Havre,2026-12-05,Lens,Le Havre,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.588601,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.411399,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.609485,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.390515,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.457486,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.542514,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.486882,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.513118,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.336496,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.663504,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Lille_Auxerre,2026-12-05,Lille,Auxerre,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.673697,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.326303,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.609485,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.390515,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.565520,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.434480,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.486882,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.513118,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.442704,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.557296,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Monaco_Angers,2026-12-05,Monaco,Angers,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.586043,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.413957,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.609485,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.390515,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.454437,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.545563,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.486882,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.513118,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.333683,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.666317,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Paris-FC_Le-Mans,2026-12-05,Paris FC,Le Mans,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.596677,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.403323,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.609485,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.390515,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.467182,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.532818,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.486882,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.513118,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.345507,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.654493,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-02T22:18:43+00:00
+F1_2026-12-05_Strasbourg_Lorient,2026-12-05,Strasbourg,Lorient,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-02T22:18:43+00:00
