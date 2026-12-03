@@ -448,3 +448,13 @@ SP1_2026-11-29_Valencia_Osasuna,2026-11-29,Valencia,Osasuna,1,1,D,0.451320,0.294
 I1_2026-11-30_Cagliari_Milan,2026-11-30,Cagliari,Milan,0,1,A,0.198706,0.250496,0.550798,0.529255,0.470745,3,7,2026-12-01T20:02:47+00:00,api,2026-12-01T20:02:47+00:00
 I1_2026-11-30_Lecce_Atalanta,2026-11-30,Lecce,Atalanta,1,2,A,0.226900,0.231930,0.541170,0.650485,0.349515,4,12,2026-12-01T20:02:47+00:00,api,2026-12-01T20:02:47+00:00
 SP1_2026-11-30_Espanol_Getafe,2026-11-30,Espanol,Getafe,0,0,D,0.459037,0.302076,0.238887,0.398458,0.601542,5,6,2026-12-01T20:02:47+00:00,api,2026-12-01T20:02:47+00:00
+E0_2026-12-02_Aston-Villa_Everton,2026-12-02,Aston Villa,Everton,2,1,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Bournemouth_Brighton,2026-12-02,Bournemouth,Brighton,0,0,D,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Brentford_Arsenal,2026-12-02,Brentford,Arsenal,1,1,D,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Chelsea_Crystal-Palace,2026-12-02,Chelsea,Crystal Palace,2,1,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Hull_Nott'm-Forest,2026-12-02,Hull,Nott'm Forest,1,1,D,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Liverpool_Sunderland,2026-12-02,Liverpool,Sunderland,2,1,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Man-City_Leeds,2026-12-02,Man City,Leeds,2,0,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+E0_2026-12-02_Newcastle_Man-United,2026-12-02,Newcastle,Man United,2,1,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+SP1_2026-12-02_Barcelona_Ath-Madrid,2026-12-02,Barcelona,Ath Madrid,2,1,H,,,,,,,,2026-12-03T01:12:12+00:00,api,
+SP1_2026-12-02_Sociedad_Real-Madrid,2026-12-02,Sociedad,Real Madrid,0,4,A,,,,,,,,2026-12-03T01:12:12+00:00,api,
