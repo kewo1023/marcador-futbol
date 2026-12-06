@@ -16253,3 +16253,34 @@ F1_2026-12-06_Troyes_Lyon,2026-12-06,Troyes,Lyon,dc-xi0020-reg002-norho+sot-w-5l
 F1_2026-12-06_Troyes_Lyon,2026-12-06,Troyes,Lyon,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.673434,live,2026-11-29,2026-12-04T01:40:10+00:00
 F1_2026-12-06_Troyes_Lyon,2026-12-06,Troyes,Lyon,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.361251,live,2026-11-29,2026-12-04T01:40:10+00:00
 F1_2026-12-06_Troyes_Lyon,2026-12-06,Troyes,Lyon,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.638749,live,2026-11-29,2026-12-04T01:40:10+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-rho+recal1000,1X2,H,0.360767,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-rho+recal1000,1X2,D,0.293479,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-rho+recal1000,1X2,A,0.345754,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,OVER,0.817658,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU25,UNDER,0.182342,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU25,OVER,0.845869,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU25,UNDER,0.154131,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,OVER,0.658570,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU35,UNDER,0.341430,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU35,OVER,0.705855,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU35,UNDER,0.294145,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,OVER,0.475497,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+w-5l,TARJETAS_OU45,UNDER,0.524503,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU45,OVER,0.537607,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TARJETAS_OU45,UNDER,0.462393,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,OVER,0.409399,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-rho+goles-w-5l,GOLES_OU25,UNDER,0.590601,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,GOLES_OU25,OVER,0.486230,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,GOLES_OU25,UNDER,0.513770,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,OVER,0.588501,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU75,UNDER,0.411499,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU75,OVER,0.581810,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU75,UNDER,0.418190,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,OVER,0.458440,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU85,UNDER,0.541560,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU85,OVER,0.451979,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU85,UNDER,0.548021,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,OVER,0.338045,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,dc-xi0020-reg002-norho+sot-w-5l,TIROS_PUERTA_OU95,UNDER,0.661955,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU95,OVER,0.336496,live,2026-12-02,2026-12-06T02:00:36+00:00
+SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,base-freq-v1,TIROS_PUERTA_OU95,UNDER,0.663504,live,2026-12-02,2026-12-06T02:00:36+00:00
