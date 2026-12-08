@@ -875,7 +875,7 @@ El loop y el dashboard:
 
 ```bash
 ./.venv/bin/python scripts/04_predict.py --dry-run   # que predeciría, sin escribir
-./.venv/bin/python scripts/05_score.py               # ingiere resultados y mide
+./.venv/bin/python scripts/05_score.py --dry-run     # ingiere resultados y mide, sin escribir
 ./.venv/bin/python scripts/06_retrain.py --dry-run   # que decidiria el gate, sin escribir
 ./.venv/bin/python scripts/07_diagnose.py            # donde pierde contra el mercado
 ./.venv/bin/python scripts/08_markets.py             # los cuatro mercados
