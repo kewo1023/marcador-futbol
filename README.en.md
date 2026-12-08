@@ -360,6 +360,35 @@ the base rate alone**: you learn whether the model adds something, not how far i
 is from what's achievable. That's a weaker measurement and it isn't treated as
 equivalent.
 
+## Newly promoted teams: a prior that didn't pass
+
+The December audit measured an extra gap against the closing line in matches
+with a newly promoted team (+0.0108, CI [+0.0002, +0.0216], 27% of matches)
+and a plausible cause: a team with no data enters with attack and defense at
+0, and regularization pulls teams with few matches toward 0. But 0 isn't "an
+average team" (the model has no intercept; the league's scoring level lives
+in the mean defense), and a promoted team isn't average either.
+`scripts/18_promoted.py` tested it in three steps:
+
+1. **Is there a typical promoted level? Yes.** Relative to its league, a
+   promoted team's first season has attack −0.26 and defense +0.21 (95 teams,
+   cohorts up to 2223, standard error 0.02), similar across the five leagues.
+2. **Does regularizing toward it pass the gate? No.** Against the full
+   champion (engine + layer): **+0.00003** [−0.0006, +0.0007]; in matches
+   with a promoted team, −0.0001 [−0.0024, +0.0021]. The engine alone did
+   improve on the tuning block (−0.0006 [−0.0011, −0.0002]), but in the gate
+   the effect sits in each promoted team's first 10 matches and flips sign by
+   cohort: −0.0074 in 2425 (weak promoted teams), +0.0035 in 2627 (stronger
+   than usual). The layer absorbs part and the rest cancels out.
+3. **Does the second division tell which cohort is strong? No.** With E1,
+   SP2, D2, I2 and F2 from the same source, second-division goals correlate
+   +0.20 with first-division attack and +0.13 with defense; out of sample,
+   for defense they predict worse than the constant.
+
+The champion doesn't change. What stays in the engine is generic: `dc.fit`
+accepts a per-team regularization center, which changes no prediction when
+unused (checked bit for bit).
+
 ## The promotion gate
 
 **The rule, in one line: the champion keeps the title unless it is beaten
@@ -741,6 +770,7 @@ python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
 ./.venv/bin/python scripts/12_markets_multi.py       # the 4 markets on 5 leagues, re-tunes w
 ./.venv/bin/python scripts/13_draws.py --dry-run     # the draws attack, against the gate
 ./.venv/bin/python scripts/17_ou_base.py             # season base rate for over/under
+./.venv/bin/python scripts/18_promoted.py            # promoted-team prior (rejected)
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard on localhost:8501
 ```
 
