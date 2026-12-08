@@ -35,7 +35,7 @@ def production_versions():
     if not champ:
         return set()
     return {champ["raw"]["model_version"]} | {
-        live_markets.market_version(champ["config"], k) for k in LIVE_MARKETS}
+        live_markets.market_version(live_markets.ENGINE, k) for k in LIVE_MARKETS}
 
 
 def fmt_ci(t, pct=True):

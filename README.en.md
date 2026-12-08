@@ -382,6 +382,22 @@ The gate's record: three rejections, one promotion (the recalibration layer,
 on five leagues), and five more rejections from the draws attack. Rejections are
 shown on the dashboard because they're the proof the gate does something.
 
+**What gets compared is what runs in production.** If the champion carries the
+recalibration layer, champion and challenger are both evaluated with that same
+layer on top and only the engine changes; if the challenger wins, the layer
+moves with it. Until December 2026 this wasn't the case: the weekly challenge
+compared bare engines, and a promotion would have silently dropped the layer
+from `champion.json`. Those weeks show up in `challenges.csv` with the champion
+named without the `+recal1000` suffix.
+
+**A pair that already lost isn't re-run every Monday.** The challenger comes
+from tuning on closed seasons, so as long as that block doesn't change it's
+always the same one: from 14/09 to 07/12 the gate faced it thirteen times in a
+row with the same result. Now the pair is re-tested only once the gate block
+has grown by 25%; repeating sooner adds no information and only gives chance
+more opportunities to cross the threshold. A challenge needs a different
+candidate, not another week of data.
+
 The production model lives in `ledger/champion.json`, **not in the code**. If it
 were a Python constant, promoting would require a human to edit a `.py` — the
 system wouldn't be correcting itself, it would be asking permission.

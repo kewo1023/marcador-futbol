@@ -51,7 +51,14 @@ jobs:
           # El mensaje dice el veredicto para que se lea en `git log` sin abrir
           # el CSV. Un historial de promociones y rechazos es el registro de
           # como evoluciono el modelo.
-          DECISION=$(python -c "import csv;r=list(csv.DictReader(open('ledger/challenges.csv')));print(r[-1]['decision'] + ' ' + r[-1]['challenger'] if r else 'sin desafios')")
-          git commit -m "gate: $DECISION ($(date -u +%Y-%m-%d))"
+          # Si no hubo desafio (el retador ya habia perdido en este bloque) solo
+          # cambio el diagnostico, y el mensaje no puede repetir el veredicto
+          # de otra semana como si fuera de hoy.
+          if git diff --quiet -- ledger/challenges.csv; then
+            git commit -m "diagnostico del campeon: $(date -u +%Y-%m-%d) (sin retador nuevo)"
+          else
+            DECISION=$(python -c "import csv;r=list(csv.DictReader(open('ledger/challenges.csv')));print(r[-1]['decision'] + ' ' + r[-1]['challenger'] if r else 'sin desafios')")
+            git commit -m "gate: $DECISION ($(date -u +%Y-%m-%d))"
+          fi
           git pull --rebase origin main
           git push origin main

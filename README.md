@@ -443,6 +443,21 @@ El primer desafío real quedó registrado y fue un **rechazo**: el retador
 (`reg=0.005`) ganaba en el bloque de afinado y perdió en el del gate. Sobreajuste
 al bloque de búsqueda, atrapado donde debía.
 
+**Se compara lo que está en producción.** Si el campeón lleva capa de
+recalibración, campeón y retador se evalúan con esa misma capa encima y solo
+cambia el motor; si el retador gana, la capa pasa con él. Hasta diciembre de
+2026 no era así: el desafío semanal enfrentaba motores sin la capa, y una
+promoción la habría borrado de `champion.json` sin aviso. Los desafíos de esas
+semanas figuran en `challenges.csv` con el campeón sin el sufijo `+recal1000`.
+
+**Una pareja que ya perdió no se repite cada lunes.** El retador sale de
+afinar en temporadas cerradas, así que mientras ese bloque no cambie es siempre
+el mismo: del 14/09 al 07/12 el gate lo enfrentó trece veces seguidas con el
+mismo resultado. Ahora la pareja vuelve a probarse solo cuando el bloque del
+gate creció un 25%; repetir antes no da información y solo le da al azar más
+oportunidades de cruzar el umbral. Para que haya desafío hace falta un
+candidato distinto, no otra semana de datos.
+
 El modelo en producción vive en `ledger/champion.json`, **no en el código**. Si
 fuera una constante de Python, promover exigiría que una persona editara un
 `.py`: el sistema no se estaría corrigiendo solo, estaría pidiendo permiso.

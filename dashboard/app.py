@@ -18,8 +18,10 @@ import streamlit as st
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
 from marcador import ledger, live_markets, promotion  # noqa: E402
+from marcador.backtest import ModelConfig            # noqa: E402
 from marcador.config import (BASE_MODEL_VERSION as BASE_MODEL,  # noqa: E402
-                             LEAGUES, LIVE_MARKETS)
+                             LEAGUES, LIVE_MARKETS, PRODUCTION_REG,
+                             PRODUCTION_USE_RHO, PRODUCTION_XI)
 from marcador.markets import BY_KEY                  # noqa: E402
 import theme                                         # noqa: E402
 
@@ -118,7 +120,12 @@ PRODUCTION_MODEL = champ["raw"]["model_version"] if champ else "(sin campeon)"
 # El modelo de tarjetas en produccion. Puede convivir en el ledger con
 # versiones anteriores (el w cambio el 10/09); aqui se muestra solo esta y
 # 05_score evalua a todas.
-OU_MODEL = ({k: live_markets.market_version(champ["config"], k) for k in LIVE_MARKETS}
+# Su motor es el de live_markets.ENGINE y no el del campeon del 1X2. Se arma
+# aqui con constantes que config.py exporta desde la F3, y no importando
+# ENGINE, para que Streamlit Cloud no necesite Reboot (regla 9).
+_OU_ENGINE = ModelConfig(xi=PRODUCTION_XI, reg=PRODUCTION_REG,
+                         use_rho=PRODUCTION_USE_RHO)
+OU_MODEL = ({k: live_markets.market_version(_OU_ENGINE, k) for k in LIVE_MARKETS}
             if champ else {})
 
 st.title("Marcador antes que modelo")

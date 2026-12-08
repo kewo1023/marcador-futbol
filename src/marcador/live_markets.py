@@ -26,10 +26,22 @@ import datetime as dt
 
 from . import dixon_coles as dc
 from .backtest import ModelConfig
-from .config import BASE_MODEL_VERSION, LIVE_MARKETS
+from .config import (BASE_MODEL_VERSION, LIVE_MARKETS, PRODUCTION_REG,
+                     PRODUCTION_USE_RHO, PRODUCTION_XI)
 from .markets import BY_KEY, market_code
 
 OUTCOMES_OU = ("OVER", "UNDER")
+
+# El motor de los mercados over/under. NO es el del campeon del 1X2.
+#
+# Hasta 2026-12 estos mercados tomaban xi y reg de champion.json, asi que una
+# promocion del 1X2 les habria cambiado el motor sin que ningun gate lo
+# probara: el gate solo mide 1X2, y el `w` de cada mercado se eligio con este
+# motor (12_markets_multi.py). Estos mercados no tienen gate (ver config.py),
+# asi que su motor se queda fijo en la configuracion con la que salieron a
+# produccion hasta que alguien lo mida aparte.
+ENGINE = ModelConfig(xi=PRODUCTION_XI, reg=PRODUCTION_REG,
+                     use_rho=PRODUCTION_USE_RHO)
 
 
 def market_version(cfg: ModelConfig, key: str) -> str:
