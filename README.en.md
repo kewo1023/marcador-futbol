@@ -389,6 +389,26 @@ The champion doesn't change. What stays in the engine is generic: `dc.fit`
 accepts a per-team regularization center, which changes no prediction when
 unused (checked bit for bit).
 
+## The layer trained on the closing line: didn't pass either
+
+The same audit proposed training the recalibration layer with the closing
+probability (margin removed) as the label instead of the result: the close is
+a far less noisy label than a 1, X or 2. It doesn't clash with the decision
+to keep the market out of the features: the odds never enter a prediction,
+they only fit the layer's weights, and only from seasons before the one being
+predicted. `scripts/19_close_label.py` blends both labels (`alpha` × close +
+(1 − `alpha`) × result), picks `alpha` and `lam` on the tuning block
+(2223-2324) and measures the pick on the gate:
+
+- **Tuning:** best was `alpha` 0.25, `lam` 300, −0.0002. Training on the
+  close alone (`alpha` 1) is worse than the champion's layer at any `lam`.
+- **Gate, against the full champion:** **−0.0004** [−0.0009, +0.0000],
+  p=0.08, 4,160 matches. A statistical tie: the champion keeps the title. The
+  block could prove gains of ~0.0005 or more, so whatever is there is smaller.
+
+The champion rebuilt inside the script matches the gate's match by match
+(deviation 0).
+
 ## The promotion gate
 
 **The rule, in one line: the champion keeps the title unless it is beaten
@@ -771,6 +791,7 @@ python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
 ./.venv/bin/python scripts/13_draws.py --dry-run     # the draws attack, against the gate
 ./.venv/bin/python scripts/17_ou_base.py             # season base rate for over/under
 ./.venv/bin/python scripts/18_promoted.py            # promoted-team prior (rejected)
+./.venv/bin/python scripts/19_close_label.py         # layer with the close as label (rejected)
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard on localhost:8501
 ```
 

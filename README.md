@@ -315,6 +315,28 @@ centro de regularización por equipo, que sin usarse no cambia ni una
 predicción (verificado bit a bit). Lo que distingue a un ascendido de otro
 —fichajes, presupuesto— no está en estos datos.
 
+## La capa entrenada con el cierre: tampoco pasó
+
+La misma auditoría propuso entrenar la capa de recalibración con la
+probabilidad del cierre (sin margen) como etiqueta en vez del resultado: el
+cierre es una etiqueta con mucho menos ruido que un 1, X o 2. No choca con la
+decisión de no usar el mercado como feature: la cuota no entra a ninguna
+predicción, solo ajusta los pesos de la capa, y solo la de temporadas
+anteriores a la que se predice. `scripts/19_close_label.py` mezcla las dos
+etiquetas (`alpha` × cierre + (1 − `alpha`) × resultado), elige `alpha` y
+`lam` en el afinado (2223-2324) y mide la elegida en el gate:
+
+- **Afinado:** la mejor fue `alpha` 0.25, `lam` 300, −0.0002. Entrenar solo
+  con el cierre (`alpha` 1) es peor que la capa del campeón con cualquier
+  `lam`.
+- **Gate, contra el campeón completo:** **−0.0004** [−0.0009, +0.0000],
+  p=0.08, 4.160 partidos. Empate estadístico: gana el campeón. El bloque
+  podía demostrar mejoras de ~0.0005 o más, así que lo que haya es más
+  chico que eso.
+
+El campeón reconstruido en el script coincide con el del gate partido a
+partido (desviación 0).
+
 ## ¿Hay valor real contra el mercado? (F7)
 
 **No.** Y la forma en que no lo hay es más interesante que el titular.
@@ -917,6 +939,7 @@ El loop y el dashboard:
 ./.venv/bin/python scripts/13_draws.py --dry-run     # ataque a los empates, contra el gate
 ./.venv/bin/python scripts/17_ou_base.py             # base de temporada en los over/under
 ./.venv/bin/python scripts/18_promoted.py            # prior de ascendidos (rechazado)
+./.venv/bin/python scripts/19_close_label.py         # capa con el cierre como etiqueta (rechazada)
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard en localhost:8501
 ```
 
@@ -975,6 +998,7 @@ scripts/
   13_draws.py     ataque a los empates: diagnostico, cinco candidatos, gate
   17_ou_base.py   over/under: base de temporada contra historial entero
   18_promoted.py  prior de recien ascendidos y segunda division (rechazado)
+  19_close_label.py  capa entrenada con el cierre como etiqueta (rechazada)
 dashboard/
   app.py          Streamlit; lee solo el ledger
 ledger/           predicciones, resultados y metricas — esto SI se versiona
