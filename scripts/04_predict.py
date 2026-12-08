@@ -289,7 +289,7 @@ def pending_fixtures(con, today, league, now_utc=None,
     now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
     horizon = today + dt.timedelta(days=horizon_days)
     return con.execute(
-        """SELECT match_id, match_date, home_team, away_team, kickoff_utc
+        """SELECT match_id, match_date, season, home_team, away_team, kickoff_utc
            FROM matches
            WHERE league = ? AND ftr IS NULL
              AND match_date >= ? AND match_date <= ?
@@ -505,7 +505,11 @@ def main():
                 continue
             ou_rows[key] += rows
             print(f"\n  {league_label(league)} — {label} "
-                  f"(base: {', '.join(f'>{l} {info['base'][l]:.0%}' for l in lines)})")
+                  f"(base: {', '.join(f'>{l} {info['base'][l]:.0%}' for l in lines)}"
+                  + ("" if info["blend_base"] == info["base"] else
+                     f"; en el blend, temporada: "
+                     f"{', '.join(f'>{l} {info['blend_base'][l]:.0%}' for l in lines)}")
+                  + ")")
             print(f"  {'partido':44}{'fecha':>12}"
                   + "".join(f"{'>'+str(l):>8}" for l in lines))
             by_match = {}

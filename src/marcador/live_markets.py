@@ -21,6 +21,14 @@ La frecuencia de over sobre TODO lo jugado en esa liga antes del primer
 partido a predecir, con el dato de tarjetas presente. 08_markets usaba las
 temporadas anteriores a la del partido; aqui, dentro de una temporada en
 curso, 'anterior a la fecha' es la version de eso que respeta la regla 4.
+
+Esa es la base de REFERENCIA (base-freq-v1) y no cambia. La base que entra
+al blend del modelo puede ser otra: con `season_prior_k` en LIVE_MARKETS es
+la temporada en curso encogida hacia todo lo anterior con k partidos de
+prior (season_base_rates). Desde 2026-12 la usan tarjetas y tiros a puerta:
+el nivel de esos eventos se mueve de una temporada a otra (criterio
+arbitral, definicion de la fuente) y el historial entero tarda anos en
+enterarse. Ver 17_ou_base.py.
 """
 import datetime as dt
 
@@ -61,13 +69,14 @@ def training_rows(con, league, key, before: dt.date):
     """Lo jugado antes de `before` con el dato del mercado presente."""
     m = BY_KEY[key]
     rows = con.execute(
-        f'''SELECT match_date, home_team, away_team,
+        f'''SELECT match_date, season, home_team, away_team,
                    "{m.home_col}" AS hg, "{m.away_col}" AS ag
             FROM matches
             WHERE league = ? AND ftr IS NOT NULL AND match_date < ?
               AND "{m.home_col}" IS NOT NULL AND "{m.away_col}" IS NOT NULL
             ORDER BY match_date''', (league, before.isoformat())).fetchall()
     return [{"date": dt.date.fromisoformat(r["match_date"]),
+             "season": r["season"],
              "home": r["home_team"], "away": r["away_team"],
              "hg": r["hg"], "ag": r["ag"]} for r in rows]
 
@@ -77,6 +86,25 @@ def base_rates(train, lines):
     n = len(train)
     return {line: sum(1 for t in train if t["hg"] + t["ag"] > line) / n
             for line in lines} if n else {}
+
+
+def season_base_rates(train, lines, season: str, k: float):
+    """Frecuencia de OVER de la temporada `season` hasta ahora, encogida
+    hacia la de todas las anteriores con `k` partidos de prior:
+    (overs_temporada + k * tasa_previa) / (n_temporada + k).
+
+    Al arrancar la temporada vale la tasa previa; con 380 partidos jugados
+    pesa la temporada casi por completo. Solo usa `train`, que ya viene
+    cortado antes del primer partido a predecir (regla 4).
+    """
+    prev = [t for t in train if t["season"] < season]
+    cur = [t for t in train if t["season"] == season]
+    prior = base_rates(prev or train, lines)
+    if not prior:
+        return {}
+    return {line: (sum(1 for t in cur if t["hg"] + t["ag"] > line)
+                   + k * prior[line]) / (len(cur) + k)
+            for line in lines}
 
 
 def predict(con, league, key, fixtures, cfg: ModelConfig, now_iso):
@@ -96,6 +124,10 @@ def predict(con, league, key, fixtures, cfg: ModelConfig, now_iso):
                  reg=cfg.reg)
     cutoff = max(t["date"] for t in train).isoformat()
     base = base_rates(train, lines)
+    # La base del blend. Sin season_prior_k es la misma que la referencia.
+    k = spec.get("season_prior_k")
+    blend_base = (season_base_rates(train, lines, fixtures[0]["season"], k)
+                  if k is not None else base)
     version = market_version(cfg, key)
 
     rows, skipped = [], []
@@ -106,7 +138,7 @@ def predict(con, league, key, fixtures, cfg: ModelConfig, now_iso):
         for line in lines:
             raw = fit.probs_over_under_line(f["home_team"], f["away_team"], line)
             b = base[line]
-            shrunk = w[line] * raw["OVER"] + (1 - w[line]) * b
+            shrunk = w[line] * raw["OVER"] + (1 - w[line]) * blend_base[line]
             for mv, p_over in ((version, shrunk), (BASE_MODEL_VERSION, b)):
                 for outcome, p in (("OVER", p_over), ("UNDER", 1 - p_over)):
                     rows.append({
@@ -116,6 +148,7 @@ def predict(con, league, key, fixtures, cfg: ModelConfig, now_iso):
                         "outcome": outcome, "prob": f"{p:.6f}", "mode": "live",
                         "info_cutoff": cutoff, "created_at": now_iso})
     return rows, {"version": version, "cutoff": cutoff, "base": base,
+                  "blend_base": blend_base,
                   "n_train": len(train), "skipped": skipped}
 
 

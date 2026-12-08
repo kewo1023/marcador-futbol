@@ -654,6 +654,17 @@ Tres cosas que este mercado hace distinto del 1X2, y por qué:
   mirado, y sobreconfiaba en el modelo en las demás. Las primeras 43
   predicciones salieron con `w-f5` y son inmutables; desde entonces se emite
   con `w-5l`, y `05_score.py` evalúa a las dos.
+- **La base del blend pasó a ser la de la temporada (2026-12).** El nivel de
+  tarjetas y de tiros a puerta se mueve de una temporada a otra (en la Serie A
+  las amarillas por partido bajaron de 4.5 a 3.2 en cinco temporadas), y la
+  frecuencia de todo el historial tarda años en enterarse.
+  `scripts/17_ou_base.py` prueba la base «temporada en curso + 50 partidos de
+  prior» con un solo `k` elegido en el afinado y bootstrap por partido: en
+  2425–2627, tarjetas **−0.0084** [−0.0126, −0.0043] y tiros a puerta
+  **−0.0038** [−0.0065, −0.0010]; goles **+0.0000** [−0.0006, +0.0006], así que
+  goles se queda como estaba. Desde entonces tarjetas firma `w-5l-t50` y tiros
+  `sot-w-5l-t50`. La referencia `base-freq-v1` no cambia: un nombre de modelo
+  no puede cambiar de definición.
 
 **Y lo que el afinado en cinco ligas dijo de los otros tres mercados.** Con una
 liga, solo tarjetas le ganaba a la base de forma concluyente. Con cinco —~3.500
@@ -871,6 +882,7 @@ El loop y el dashboard:
 ./.venv/bin/python scripts/11_diagnose_multi.py      # lo mismo en 5 ligas, con intervalos
 ./.venv/bin/python scripts/12_markets_multi.py       # los 4 mercados en 5 ligas, re-afina w
 ./.venv/bin/python scripts/13_draws.py --dry-run     # ataque a los empates, contra el gate
+./.venv/bin/python scripts/17_ou_base.py             # base de temporada en los over/under
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard en localhost:8501
 ```
 
@@ -927,6 +939,7 @@ scripts/
   11_diagnose_multi.py  lo mismo en 5 ligas, y si la brecha es demostrable
   12_markets_multi.py   los cuatro mercados en 5 ligas; re-afina el w de tarjetas
   13_draws.py     ataque a los empates: diagnostico, cinco candidatos, gate
+  17_ou_base.py   over/under: base de temporada contra historial entero
 dashboard/
   app.py          Streamlit; lee solo el ledger
 ledger/           predicciones, resultados y metricas — esto SI se versiona
