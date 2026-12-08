@@ -1,0 +1,5 @@
+prueba,valor,ci_low,ci_high,p_value,n,nota,computed_at
+gate todos,0.000031,-0.000597,0.000661,0.9267,4160,offset ataque -0.26 defensa 0.21,2026-12-08T18:02:07+00:00
+gate con ascendido,-0.000123,-0.002386,0.002134,0.9052,1153,offset ataque -0.26 defensa 0.21,2026-12-08T18:02:07+00:00
+ataque ~ goles a favor en 2a,0.197671,,,,136,ECM fuera de muestra 2a 0.0351 vs constante 0.0356,2026-12-08T18:02:07+00:00
+defensa ~ goles en contra en 2a,0.129921,,,,136,ECM fuera de muestra 2a 0.0362 vs constante 0.0341,2026-12-08T18:02:07+00:00

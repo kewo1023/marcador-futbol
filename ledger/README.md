@@ -34,6 +34,7 @@ evaluando; el reloj de GitHub, no. Cualquiera puede auditar el proyecto con
 | `postponed.csv` | Partidos predichos que la fuente movió a otra fecha: id viejo → id nuevo, con la hora vieja y la nueva (hora vieja vacía = la fecha original era provisional). Un aplazamiento **no se evalúa**; una fecha provisional corregida sí, con el resultado del id real | Solo se agregan (una fila por cada cambio de fecha; la última manda) |
 | `results_health.csv` | Por corrida y liga, hasta dónde llega la fuente de resultados y cuántos partidos ya jugados le faltan | Solo se agregan |
 | `ou_base.csv` | Over/under: la base de temporada (k partidos de prior) contra la de todo el historial, por mercado y temporada, con bootstrap pareado por partido. Lo escribe `scripts/17_ou_base.py` | Se reescribe entero |
+| `promoted.csv` | Prior de recién ascendidos: el candidato contra el campeón en el gate (todos y solo partidos con ascendido) y la señal de segunda división. Lo escribe `scripts/18_promoted.py`. Rechazado | Se reescribe entero |
 | `calendar.csv` | Los parones de la temporada (8+ días entre dos fechas con partido), por liga y para las cinco juntas (`ALL`, la firma de una fecha FIFA). Derivado del calendario completo de la fuente de fixtures: solo fechas, ningún partido | Sí: se rehace cuando el calendario cambia |
 
 `results.csv` guarda lo mínimo para poder verificar el marcador sin bajar nada

@@ -282,6 +282,39 @@ mercado discrimina empates bien (0.121). Cerrar ese frente exige información
 que prediga empates, no una palanca de calibración. Los cinco desafíos están en
 `ledger/challenges.csv`, con sus intervalos.
 
+## Los recién ascendidos: un prior que no pasó
+
+La auditoría de diciembre midió una brecha extra contra el cierre en partidos
+con un recién ascendido (+0.0108, IC [+0.0002, +0.0216], un 27% de los
+partidos) y encontró una causa plausible: un equipo sin datos entra al modelo
+con ataque y defensa en 0, y la regularización empuja hacia 0 a quien tiene
+pocos partidos. Pero 0 no es "equipo promedio" —el modelo no tiene
+intercepto, y el nivel de goles de la liga vive en la media de las defensas—
+y un ascendido tampoco es promedio. `scripts/18_promoted.py` lo probó en tres
+pasos:
+
+1. **¿Hay un nivel típico de ascendido? Sí.** Relativo a la media de su liga,
+   un ascendido en su primer año tiene ataque −0.26 y defensa +0.21 (95
+   equipos de las camadas hasta 2223, error estándar 0.02), y se parece en
+   las cinco ligas.
+2. **¿Regularizar hacia ese nivel pasa el gate? No.** Contra el campeón
+   completo (motor + capa): **+0.00003** [−0.0006, +0.0007]. Solo en partidos
+   con ascendido: −0.0001 [−0.0024, +0.0021]. El motor solo sí mejoraba en el
+   afinado (−0.0006 [−0.0011, −0.0002]), pero en el gate el efecto se
+   concentra en las 10 primeras jornadas de cada ascendido y cambia de signo
+   con la camada: −0.0074 en 2425 (ascendidos flojos), +0.0035 en 2627
+   (ascendidos mejores que lo típico). La capa absorbe una parte y el resto se
+   cancela.
+3. **¿La segunda división dice qué camada es fuerte? No.** Con los datos de
+   E1, SP2, D2, I2 y F2 de la misma fuente, los goles en segunda correlacionan
+   +0.20 con el ataque en primera y +0.13 con la defensa. Fuera de muestra,
+   para la defensa predicen peor que la constante.
+
+El campeón no cambia. En el motor queda lo genérico: `dc.fit` acepta un
+centro de regularización por equipo, que sin usarse no cambia ni una
+predicción (verificado bit a bit). Lo que distingue a un ascendido de otro
+—fichajes, presupuesto— no está en estos datos.
+
 ## ¿Hay valor real contra el mercado? (F7)
 
 **No.** Y la forma en que no lo hay es más interesante que el titular.
@@ -883,6 +916,7 @@ El loop y el dashboard:
 ./.venv/bin/python scripts/12_markets_multi.py       # los 4 mercados en 5 ligas, re-afina w
 ./.venv/bin/python scripts/13_draws.py --dry-run     # ataque a los empates, contra el gate
 ./.venv/bin/python scripts/17_ou_base.py             # base de temporada en los over/under
+./.venv/bin/python scripts/18_promoted.py            # prior de ascendidos (rechazado)
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard en localhost:8501
 ```
 
@@ -940,6 +974,7 @@ scripts/
   12_markets_multi.py   los cuatro mercados en 5 ligas; re-afina el w de tarjetas
   13_draws.py     ataque a los empates: diagnostico, cinco candidatos, gate
   17_ou_base.py   over/under: base de temporada contra historial entero
+  18_promoted.py  prior de recien ascendidos y segunda division (rechazado)
 dashboard/
   app.py          Streamlit; lee solo el ledger
 ledger/           predicciones, resultados y metricas — esto SI se versiona

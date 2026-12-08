@@ -109,10 +109,15 @@ class DixonColesFit:
         # aplica a las dos tasas por igual porque un arbitro tarjetero lo es
         # para los dos equipos. Vale 1.0 mientras nadie la use.
         scale = getattr(self, "context_scale", 1.0)
-        att_h = self.attack[ih] if ih is not None else 0.0
-        def_h = self.defense[ih] if ih is not None else 0.0
-        att_a = self.attack[ia] if ia is not None else 0.0
-        def_a = self.defense[ia] if ia is not None else 0.0
+        # Un equipo sin datos entra con `unknown_prior` si quien ajusta lo
+        # fija (scripts/18_promoted.py); si no, con (0, 0), que NO es el
+        # promedio de la liga: la defensa media de una liga va de +0.03 a
+        # +0.24 porque el modelo no tiene intercepto.
+        u_att, u_def = getattr(self, "unknown_prior", (0.0, 0.0))
+        att_h = self.attack[ih] if ih is not None else u_att
+        def_h = self.defense[ih] if ih is not None else u_def
+        att_a = self.attack[ia] if ia is not None else u_att
+        def_a = self.defense[ia] if ia is not None else u_def
         lam = np.exp(att_h + def_a + self.home_adv) * scale
         mu = np.exp(att_a + def_h) * scale
         return float(lam), float(mu)
@@ -251,7 +256,8 @@ def _tau_derivs(x, y, lam, mu, rho):
     return dl, dm, dr
 
 
-def _neg_log_likelihood(params, n_teams, hi, ai, x, y, w, use_rho, reg=0.0):
+def _neg_log_likelihood(params, n_teams, hi, ai, x, y, w, use_rho, reg=0.0,
+                        c_att=None, c_def=None):
     """Que tan mal explican estos parametros los marcadores que ocurrieron,
     y en que direccion habria que moverlos. Devuelve (valor, gradiente).
 
@@ -277,6 +283,11 @@ def _neg_log_likelihood(params, n_teams, hi, ai, x, y, w, use_rho, reg=0.0):
     extremos estimados sobre aire, y el modelo emite cosas como 0.7% a un
     resultado que despues ocurre. log-loss cobra esos casos carisimo: un solo
     partido asi pesa mas que cien predicciones buenas.
+
+    c_att / c_def: el CENTRO del castigo por equipo (por defecto 0). Sirven
+    para empujar a un recien ascendido hacia el nivel tipico de un ascendido
+    y no hacia el de un equipo de mitad de tabla. Se probo en 2026-12 y no
+    paso el gate (scripts/18_promoted.py); queda como herramienta.
     """
     attack, defense, home_adv, rho = _unpack(params, n_teams)
     if not use_rho:
@@ -301,8 +312,10 @@ def _neg_log_likelihood(params, n_teams, hi, ai, x, y, w, use_rho, reg=0.0):
     # escala, subir xi (que reduce el peso total) volveria la regularizacion
     # relativamente mas fuerte sin haberla tocado.
     scale = reg * w.sum()
+    d_att = attack if c_att is None else attack - c_att
+    d_def = defense if c_def is None else defense - c_def
     if reg:
-        nll += scale * (np.sum(attack ** 2) + np.sum(defense ** 2))
+        nll += scale * (np.sum(d_att ** 2) + np.sum(d_def ** 2))
 
     # Derivada respecto a las TASAS. Como lambda = exp(suma de parametros), la
     # regla de la cadena hacia cada parametro es simplemente multiplicar por la
@@ -315,8 +328,8 @@ def _neg_log_likelihood(params, n_teams, hi, ai, x, y, w, use_rho, reg=0.0):
     g_att = (np.bincount(hi, g_lam, n_teams) + np.bincount(ai, g_mu, n_teams))
     g_def = (np.bincount(ai, g_lam, n_teams) + np.bincount(hi, g_mu, n_teams))
     if reg:
-        g_att = g_att - 2.0 * scale * attack
-        g_def = g_def - 2.0 * scale * defense
+        g_att = g_att - 2.0 * scale * d_att
+        g_def = g_def - 2.0 * scale * d_def
     g_home = g_lam.sum()
     g_rho = np.sum(w * dtau_dr / tau) if use_rho else 0.0
 
@@ -344,12 +357,15 @@ def time_weights(match_dates, cutoff, xi):
 
 
 def fit(matches, cutoff, xi=0.0, use_rho=True, reg=0.0,
-        warm_start=None, max_iter=500):
+        warm_start=None, max_iter=500, centers=None):
     """Ajusta el modelo con los partidos dados.
 
     `matches` debe traer SOLO partidos anteriores a `cutoff`. Esa es la regla 4
     y quien llama es responsable de respetarla; aqui se verifica y se falla
     fuerte si se viola, porque un leakage silencioso es peor que un error.
+
+    `centers`: {equipo: (ataque, defensa)} hacia donde empuja la
+    regularizacion a ESE equipo en vez de hacia 0. Equipos ausentes, 0.
     """
     dates = [m["date"] for m in matches]
     if dates and max(dates) >= cutoff:
@@ -385,9 +401,16 @@ def fit(matches, cutoff, xi=0.0, use_rho=True, reg=0.0,
     bounds = [(-3, 3)] * (n - 1) + [(-3, 3)] * n + [(-1, 1)]
     bounds.append(RHO_BOUNDS if use_rho else (0.0, 0.0))
 
+    c_att = c_def = None
+    if centers:
+        c_att, c_def = np.zeros(n), np.zeros(n)
+        for t, (ca, cd) in centers.items():
+            if t in idx:
+                c_att[idx[t]], c_def[idx[t]] = ca, cd
+
     res = minimize(
         _neg_log_likelihood, p0,
-        args=(n, hi, ai, x, y, w, use_rho, reg),
+        args=(n, hi, ai, x, y, w, use_rho, reg, c_att, c_def),
         jac=True,                       # la funcion devuelve (valor, gradiente)
         method="L-BFGS-B", bounds=bounds,
         # Con decaimiento fuerte el ajuste necesita ~230 iteraciones. Con el
