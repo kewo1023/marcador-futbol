@@ -57,8 +57,13 @@ jobs:
       - name: Cargar el historico
         run: python scripts/01_ingest.py
 
+      # El token es el de la API de resultados. Aqui solo se usa si una liga
+      # no baja o su archivo de fixtures esta congelado: entonces esa liga se
+      # lee de football-data.org (respaldo, ver src/marcador/fixtures.py).
       - name: Emitir predicciones
         run: python scripts/04_predict.py
+        env:
+          FOOTBALL_DATA_TOKEN: ${{ secrets.FOOTBALL_DATA_TOKEN }}
 
       - name: Guardar en el ledger
         run: |

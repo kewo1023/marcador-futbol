@@ -776,6 +776,32 @@ el precio de poder juzgar la fuente nueva contra la vieja con una serie y no
 con una anécdota. El dashboard muestra la última corrida y cuenta las que
 tuvieron problema.
 
+### Una fuente de fixtures congelada ya no cuesta partidos
+
+Del 16 de octubre al 7 de diciembre de 2026 la fuente de fixtures dejó de
+regenerar el archivo de la Premier, y las otras cuatro ligas siguieron normales.
+Nada lo dijo: `file_age_hours` crecía en el ledger hasta pasar las 1.200 h, pero
+nadie lo leía. Los partidos que la liga movió por la televisión se predijeron
+con la fecha vieja (el sábado 15:00 que la Premier usa de comodín) y los reales
+nunca se predijeron: cinco quedaron en `missed.csv`.
+
+Desde el 2026-12-08 hay dos defensas. La alarma (`04_predict.py --alarma`)
+pone el job en rojo si una liga tiene partidos jugados hace más de 48 h sin
+marcador. Y el respaldo: una liga congelada, o que no bajó, se lee de la
+temporada completa de football-data.org, la misma API que trae los
+resultados. Antes de activarlo se comparó contra la fuente principal en las
+cinco ligas: los 101 partidos de las tres semanas siguientes con el mismo
+`match_id` y la misma hora, y los 656 ya jugados con el mismo marcador. Con
+el respaldo, los cinco aplazamientos de diciembre se habrían visto a tiempo.
+
+La API distingue `TIMED` (hora confirmada) de `SCHEDULED` (fecha con hora
+comodín); el segundo entra como hora sin confirmar, así que un partido así
+se predice como fecha provisional y no como un horario que después resulta
+falso. Con el respaldo cubriendo una liga, la alarma no se pone en rojo (no se
+pierden predicciones), pero la salud sigue midiendo la fuente principal y el
+tablero dice qué liga va por respaldo. Sin `FOOTBALL_DATA_TOKEN`, todo sigue
+como antes y la alarma sí salta.
+
 ### «0 partidos jugados» con cuatro partidos ya terminados
 
 El sábado 12/09 por la mañana el dashboard decía «Ya jugados: 0» con los cuatro

@@ -137,6 +137,12 @@ en los secrets de Actions. **Jamás en el repo, ni en un log, ni en el chat.**
 Si se filtra, se revoca y se genera otro; borrarlo de un commit no lo saca del
 historial.
 
+Desde el 2026-12-08 la misma API respalda los **fixtures**: una liga cuyo
+archivo no baja o está congelado se lee de ella (`fixtures.download_all`).
+El respaldo usa su propia tabla de alias y tiene que producir el mismo
+`match_id` que la fuente principal; cualquier cambio en esa traducción se
+valida comparando las dos fuentes sobre partidos reales antes del commit.
+
 ## Regla 9 — Un push que añade un módulo exige reboot en Streamlit Cloud
 
 Streamlit Cloud redespliega en cada push sin reiniciar el proceso de Python.
