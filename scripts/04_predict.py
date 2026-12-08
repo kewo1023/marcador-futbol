@@ -2,6 +2,7 @@
 """F3 · Emite predicciones de los proximos partidos y las guarda en el ledger.
 
     ./.venv/bin/python scripts/04_predict.py [--dry-run]
+    ./.venv/bin/python scripts/04_predict.py --alarma   # solo lee el ledger
 
 Corre a diario en GitHub Actions. Es la mitad del ciclo que la fase 3 automatiza:
 esta escribe antes del partido, y 05_score.py mide despues.
@@ -24,7 +25,8 @@ from marcador import (backtest, db, dixon_coles as dc, market_pre,  # noqa: E402
 from marcador.backtest import ModelConfig                   # noqa: E402
 from marcador.baseline import MARKET_1X2, OUTCOMES, register_model  # noqa: E402
 from marcador.config import (BASE_MODEL_VERSION, CURRENT_SEASON,  # noqa: E402
-                             FIXTURES_LOOKAHEAD_DAYS, LEAGUES, LIVE_MARKETS,
+                             FIXTURES_LOOKAHEAD_DAYS, FIXTURES_OVERDUE_HOURS,
+                             LEAGUES, LIVE_MARKETS,
                              PRODUCTION_REG, PRODUCTION_USE_RHO, PRODUCTION_XI,
                              league_label)
 from marcador.markets import BY_KEY                         # noqa: E402
@@ -71,7 +73,8 @@ def report_source(snap, today, dry=False):
             "file_last_date": h.get("last") or "",
             "file_age_hours": (f"{h['age_hours']:.1f}" if h.get("age_hours") is not None else ""),
             "error": snap.errors.get(lg, ""),
-            "unknown_teams": "|".join(unknown_by_lg.get(lg, []))})
+            "unknown_teams": "|".join(unknown_by_lg.get(lg, [])),
+            "overdue": len(h["overdue"]) if "overdue" in h else ""})
     if not dry:
         ledger.append_health(health_rows)
     print(f"Fuente de fixtures: fixturedownload.com · {len(snap.files)} de "
@@ -86,6 +89,11 @@ def report_source(snap, today, dry=False):
         sin = (f", {h['unconfirmed']} SIN HORA" if h["unconfirmed"] else "")
         print(f"  {etiqueta:16} {h['upcoming']:2} partidos en la ventana{sin}"
               f" · archivo hasta {h['last']} · escrito hace {edad}")
+        if h["overdue"]:
+            print(f"  {'':16} ALARMA: {len(h['overdue'])} jugados hace mas de "
+                  f"{FIXTURES_OVERDUE_HOURS} h sin marcador en el archivo "
+                  "(congelado?): " + ", ".join(h["overdue"][:4])
+                  + (" ..." if len(h["overdue"]) > 4 else ""))
     if snap.unknown:
         print("  AVISO: nombres que la tabla de alias no reconoce. Sus partidos "
               "NO se predijeron")
@@ -94,7 +102,46 @@ def report_source(snap, today, dry=False):
         for lg, name in snap.unknown:
             print(f"    {lg}: {name!r}  -> agregar a src/marcador/aliases.py")
         print("  05_score.py los va a reportar en missed.csv cuando se jueguen.")
-    return bool(snap.errors) or bool(snap.unknown)
+    return (bool(snap.errors) or bool(snap.unknown)
+            or any(salud[lg]["overdue"] for lg in salud))
+
+
+def check_alarm():
+    """La ultima corrida de ledger/source_health.csv, leida como alarma.
+
+    Corre como paso aparte del workflow, DESPUES del commit: si esto fallara
+    dentro de main(), el job se cortaria antes de guardar el ledger. Sale con
+    1 si alguna liga no bajo, trae equipos sin alias o tiene partidos jugados
+    sin marcador; el job queda en rojo y GitHub avisa. Antes de esto, un
+    nombre sin alias (Troyes, 2026-12-06) o un archivo congelado (Premier,
+    octubre a diciembre) solo quedaban en un log que nadie leia.
+    """
+    rows = ledger.read_health()
+    if not rows:
+        print("Sin filas en source_health.csv: nada que revisar.")
+        return 0
+    last = max(r["checked_at"] for r in rows)
+    bad = []
+    for r in rows:
+        if r["checked_at"] != last:
+            continue
+        lg = league_label(r["league"])
+        if r.get("error"):
+            bad.append(f"{lg}: no bajo ({r['error']})")
+        if r.get("unknown_teams"):
+            bad.append(f"{lg}: sin alias {r['unknown_teams']!r} -> "
+                       "src/marcador/aliases.py; sus partidos no se predicen")
+        if r.get("overdue") not in ("", "0", None):
+            bad.append(f"{lg}: {r['overdue']} partidos jugados sin marcador "
+                       "en el archivo: la fuente parece congelada y las "
+                       "fechas cambiadas no llegan")
+    if not bad:
+        print(f"Fuente de fixtures sana en la corrida {last}.")
+        return 0
+    print(f"ALARMA en la corrida {last}:")
+    for b in bad:
+        print(f"  {b}")
+    return 1
 
 
 def record_postponed(snap, now_utc=None, dry=False):
@@ -295,6 +342,8 @@ def apply_recalibration(layer, match_id, probs, feats_now):
 
 
 def main():
+    if "--alarma" in sys.argv:
+        return check_alarm()
     dry = "--dry-run" in sys.argv
     today = dt.date.today()
     con = db.init_db()

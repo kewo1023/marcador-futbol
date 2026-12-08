@@ -32,8 +32,8 @@ from pathlib import Path
 
 from .aliases import FIXTUREDOWNLOAD, UnknownTeam, canonical
 from .config import (BREAK_MIN_DAYS, CURRENT_SEASON, FIXTURE_SOURCES,
-                     FIXTURES_BASE_URL, FIXTURES_LOOKAHEAD_DAYS, RAW_DIR,
-                     USER_AGENT)
+                     FIXTURES_BASE_URL, FIXTURES_LOOKAHEAD_DAYS,
+                     FIXTURES_OVERDUE_HOURS, RAW_DIR, USER_AGENT)
 from .ingest import FIELD_MAP, make_match_id
 
 
@@ -125,6 +125,14 @@ def _parse(path: Path):
                "round": r.get("Round Number", "")}
 
 
+def _known(league: str, name: str) -> bool:
+    try:
+        canonical(FIXTUREDOWNLOAD, league, name)
+        return True
+    except UnknownTeam:
+        return False
+
+
 def fixture_rows(snap: FixturesSnapshot, league: str):
     """Los partidos POR JUGAR de una liga, listos para `ingest.upsert_fixtures`.
 
@@ -148,7 +156,7 @@ def fixture_rows(snap: FixturesSnapshot, league: str):
             away = canonical(FIXTUREDOWNLOAD, league, r["away"])
         except UnknownTeam:
             for name in (r["home"], r["away"]):
-                if name not in FIXTUREDOWNLOAD[league] and (league, name) not in snap.unknown:
+                if not _known(league, name) and (league, name) not in snap.unknown:
                     snap.unknown.append((league, name))
             continue
         when = r["when"]
@@ -245,7 +253,9 @@ def rescheduled(snap: FixturesSnapshot, league: str, candidates) -> list[dict]:
 
 
 def health(snap: FixturesSnapshot, today: dt.date,
-           lookahead_days: int = FIXTURES_LOOKAHEAD_DAYS) -> dict:
+           lookahead_days: int = FIXTURES_LOOKAHEAD_DAYS,
+           now_utc: dt.datetime | None = None,
+           overdue_hours: int = FIXTURES_OVERDUE_HOURS) -> dict:
     """Por liga: cuantos partidos vienen en la ventana y cuantos sin hora.
 
     Es lo que el log imprime siempre, haya predicciones o no. Sustituye al
@@ -255,12 +265,26 @@ def health(snap: FixturesSnapshot, today: dt.date,
     """
     out = {}
     horizon = today + dt.timedelta(days=lookahead_days)
+    now_utc = now_utc or dt.datetime.now(dt.timezone.utc)
+    cutoff = now_utc - dt.timedelta(hours=overdue_hours)
+    # Solo lo reciente: un partido suspendido que la fuente deja sin marcador
+    # para siempre no debe tener la alarma en rojo el resto de la temporada.
+    since = cutoff - dt.timedelta(days=14)
     for lg, f in snap.files.items():
         n = unconfirmed = 0
         first = last = None
+        overdue = []
         for r in _parse(f.path):
             if r["result"]:
                 continue
+            # Jugado hace rato y sin marcador: el archivo no se esta moviendo.
+            # Con hora sin confirmar (00:00) se mide desde el fin de ese dia.
+            when = r["when"]
+            if when.hour == 0 and when.minute == 0:
+                when += dt.timedelta(days=1)
+            if since < when <= cutoff:
+                overdue.append(f"{r['when'].date().isoformat()} "
+                               f"{r['home']}-{r['away']}")
             d = r["when"].date()
             first = d if first is None or d < first else first
             last = d if last is None or d > last else last
@@ -269,7 +293,8 @@ def health(snap: FixturesSnapshot, today: dt.date,
                 if r["when"].hour == 0 and r["when"].minute == 0:
                     unconfirmed += 1
         out[lg] = {"upcoming": n, "unconfirmed": unconfirmed,
-                   "first": first, "last": last, "age_hours": f.age_hours}
+                   "first": first, "last": last, "age_hours": f.age_hours,
+                   "overdue": overdue}
     return out
 
 

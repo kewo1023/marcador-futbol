@@ -576,17 +576,27 @@ else:
                 if lights.get(m) == "verde" else "No apostar"
                 for m in tv["market"]]
             tv["partido"] = tv["home_team"] + " – " + tv["away_team"]
+            # La prediccion se congela al emitirse (regla 3): sin esta columna
+            # el top 10 se lee como un calculo de ahora. Tras un push sin
+            # reboot, betting.selections viejo no trae created_at (regla 9).
+            cols = ["qué hacer", "partido", "selección", "cuota mínima",
+                    "modelo", "mercado", "fecha"]
+            if "created_at" in tv:
+                tz = viewer_tz()
+                tv["emitida"] = [fmt_kickoff(c, "—", tz) if c else "—"
+                                 for c in tv["created_at"]]
+                cols.append("emitida")
             # Lo que decide va a la izquierda: en un celular la tabla se
             # corta por la derecha y lo ultimo solo se ve desplazando.
-            st.dataframe(tv[["qué hacer", "partido", "selección", "cuota mínima",
-                             "modelo", "mercado", "fecha"]],
-                         use_container_width=True, hide_index=True)
+            st.dataframe(tv[cols], use_container_width=True, hide_index=True)
             st.caption("`cuota mínima` = 1 / probabilidad del modelo: a una cuota "
                        "menor la apuesta pierde dinero aunque el modelo tenga "
                        "razón. `mercado` es el promedio de casas sin margen, la "
-                       "última línea antes del partido. De cada partido y "
-                       "mercado sale un solo lado: el que el modelo ve más "
-                       "probable.")
+                       "última línea antes del partido. `emitida` es cuándo se "
+                       "calculó la predicción: no se recalcula después, así que "
+                       "no ve lo que movió la línea desde entonces. De cada "
+                       "partido y mercado sale un solo lado: el que el modelo "
+                       "ve más probable.")
 
     # Paper trading: las reglas aplicadas a lo ya jugado, sin dinero.
     st.markdown("#### Paper trading")
@@ -864,13 +874,22 @@ if not health.empty:
                "partidos en la ventana cuya hora la liga aún no confirmó; "
                "`archivo hace` es cuánto llevaba el archivo sin regenerarse. "
                "Un error o un nombre sin alias aquí es un partido que no se "
-               "predijo.")
+               "predijo. `jugados sin marcador` cuenta partidos de las dos "
+               "últimas semanas jugados hace más de 48 h que el archivo aún "
+               "no cierra: si no es cero, la fuente está congelada y un "
+               "cambio de fecha no va a llegar.")
     h = health.copy()
+    # overdue existe desde el 2026-12-08; antes la columna no esta (regla 9:
+    # el ledger puede ir por delante o por detras del codigo desplegado).
+    if "overdue" not in h:
+        h["overdue"] = ""
+    h["overdue"] = h["overdue"].fillna("")
     h["checked_at"] = h["checked_at"].str[:16].str.replace("T", " ")
     h["file_age_hours"] = pd.to_numeric(h["file_age_hours"], errors="coerce")
     last = h["checked_at"].max()
     latest = h[h["checked_at"] == last]
-    problems = h[(h["error"] != "") | (h["unknown_teams"] != "")]
+    problems = h[(h["error"] != "") | (h["unknown_teams"] != "")
+                 | ~h["overdue"].isin(["", "0"])]
     c1, c2, c3 = st.columns(3)
     c1.metric("Corridas registradas", h["checked_at"].nunique())
     c2.metric("Última", last + " UTC")
@@ -880,14 +899,17 @@ if not health.empty:
                                    "unconfirmed": "sin hora",
                                    "file_last_date": "archivo hasta",
                                    "file_age_hours": "archivo hace (h)",
-                                   "unknown_teams": "sin alias"})
+                                   "unknown_teams": "sin alias",
+                                   "overdue": "jugados sin marcador"})
             [["liga", "en ventana", "sin hora", "archivo hasta",
-              "archivo hace (h)", "error", "sin alias"]])
+              "archivo hace (h)", "jugados sin marcador", "error",
+              "sin alias"]])
     view["liga"] = view["liga"].map(lambda c: LEAGUES.get(c, c))
     st.dataframe(view, use_container_width=True, hide_index=True)
     if not problems.empty:
-        st.warning(f"{len(problems)} filas con error o nombre sin alias en el "
-                   "historial. Última: " + problems["checked_at"].max())
+        st.warning(f"{len(problems)} filas con error, nombre sin alias o "
+                   "partidos sin marcador en el historial. Última: "
+                   + problems["checked_at"].max())
 
 # --- Salud de la fuente de resultados ----------------------------------------
 rhealth = pd.DataFrame(ledger.read_results_health())
