@@ -733,7 +733,7 @@ python3 scripts/02_baseline.py   # baseline predictions and the scoreboard
 python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
 ./.venv/bin/python scripts/03_dixon_coles.py         # fit, backtest, compare
 ./.venv/bin/python scripts/04_predict.py --dry-run   # what it would predict today
-./.venv/bin/python scripts/05_score.py               # ingest results and score
+./.venv/bin/python scripts/05_score.py --dry-run     # ingest results and score, without writing
 ./.venv/bin/python scripts/06_retrain.py --dry-run   # what the gate would decide
 ./.venv/bin/python scripts/07_diagnose.py            # where it loses to the market
 ./.venv/bin/python scripts/08_markets.py             # the four markets

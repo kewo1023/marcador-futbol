@@ -1,7 +1,13 @@
 #!/usr/bin/env python3
 """F3 · Ingiere resultados, los cruza con lo predicho y recalcula el marcador.
 
-    ./.venv/bin/python scripts/05_score.py
+    ./.venv/bin/python scripts/05_score.py [--dry-run]
+
+Con --dry-run corre ENTERO sobre una copia temporal del ledger y la borra al
+terminar: imprime lo mismo (resultados nuevos, marcador, missed) y el ledger
+real no se toca. Hasta 2026-12-08 la bandera no existia y se ignoraba en
+silencio, aunque la regla 8 la daba por buena: una prueba local reescribio
+metrics.csv y results_health.csv.
 
 Es la otra mitad del ciclo. Corre a diario en GitHub Actions, despues de que se
 juegan los partidos.
@@ -11,11 +17,27 @@ kickoff, sin saber el resultado. Es distinto del backtest, y vale mas: un
 backtest lo puede inflar cualquiera sin darse cuenta, un track record en vivo
 no, porque las predicciones ya estaban escritas y versionadas.
 """
+import atexit
 import datetime as dt
+import os
+import shutil
 import sys
+import tempfile
 from pathlib import Path
 
-sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
+ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+# Tiene que ir ANTES de importar marcador: ledger.py fija sus rutas al
+# importarse, a partir de MARCADOR_LEDGER_DIR. Se copia el ledger que este
+# configurado (el real o uno de prueba), y la copia se borra al salir.
+DRY = "--dry-run" in sys.argv
+if DRY:
+    _src = Path(os.environ.get("MARCADOR_LEDGER_DIR", ROOT / "ledger"))
+    _tmp = Path(tempfile.mkdtemp(prefix="ledger-dry-"))
+    shutil.copytree(_src, _tmp / "ledger")
+    os.environ["MARCADOR_LEDGER_DIR"] = str(_tmp / "ledger")
+    atexit.register(shutil.rmtree, _tmp, ignore_errors=True)
 
 from marcador import (db, ingest, ledger, live_markets, promotion,  # noqa: E402
                       results_api, scoring)
@@ -364,6 +386,9 @@ EXIT_MISSED = 3
 
 
 def main():
+    if DRY:
+        print(f"--dry-run: se trabaja sobre una copia del ledger "
+              f"({ledger.LEDGER_DIR}); el real no se toca.\n")
     con = db.init_db()
     n, files = refresh(con)
     print(f"Temporada en curso re-ingestada: {n} partidos\n")
