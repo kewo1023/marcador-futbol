@@ -132,6 +132,7 @@ def selections(preds, pre, versions):
             "market": market, "outcome": outcome, "p_model": prob,
             "p_pre": p_pre, "min_odds": 1 / prob if prob > 0 else None,
             "edge": (prob - p_pre) if p_pre is not None else None,
+            "created_at": p.get("created_at"),
         })
     return out
 

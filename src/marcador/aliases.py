@@ -127,6 +127,7 @@ FIXTUREDOWNLOAD = {
         "AJ Auxerre": "Auxerre",
         "AS Monaco": "Monaco",
         "Angers SCO": "Angers",
+        "ESTAC Troyes": "Troyes",          # asi desde el 2026-12-06
         "Estac Troyes": "Troyes",
         "FC Lorient": "Lorient",
         "Havre Athletic Club": "Le Havre",
@@ -266,4 +267,11 @@ def canonical(table: dict, league: str, name: str) -> str:
     try:
         return table[league][name]
     except KeyError:
-        raise UnknownTeam(f"{league}: {name!r} no esta en la tabla de alias") from None
+        pass
+    # Mismo nombre con otras mayusculas no es adivinar: 'Estac Troyes' paso a
+    # 'ESTAC Troyes' el 2026-12-06 y sus partidos se saltaron dos dias. Solo
+    # vale si hay UNA coincidencia exacta salvo mayusculas.
+    hits = {v for k, v in table[league].items() if k.casefold() == name.casefold()}
+    if len(hits) == 1:
+        return hits.pop()
+    raise UnknownTeam(f"{league}: {name!r} no esta en la tabla de alias")

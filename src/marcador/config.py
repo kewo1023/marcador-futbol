@@ -115,6 +115,15 @@ FIXTURE_SOURCES = {
 # "cuando se escribio el archivo", es "los partidos que vienen, ¿tienen hora?".
 FIXTURES_LOOKAHEAD_DAYS = 3
 
+# Cuantas horas despues del kickoff un partido sin marcador en el archivo de
+# fixtures deja de ser "aun no lo actualizan" y pasa a ser "el archivo esta
+# congelado". La edad del archivo no sirve de alarma: la Premier paso semanas
+# normales con 200+ h sin regenerarse. Lo que si delata el congelamiento es
+# que lo jugado no aparece: del 2026-10-17 al 2026-12-08 el archivo de la
+# Premier no se movio, las fechas cambiadas no llegaron y cinco predicciones
+# quedaron firmadas con el dia equivocado (ledger/postponed.csv).
+FIXTURES_OVERDUE_HOURS = 48
+
 # Cuantos dias entre dos fechas con partido de una liga cuentan como paron
 # (fecha FIFA, copa, fin de ano) y no como una semana normal. Entre jornadas
 # consecutivas hay a lo sumo ~5 dias; 8 no se da sin un paron de por medio.

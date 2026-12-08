@@ -96,3 +96,9 @@ jobs:
           fi
           git pull --rebase origin main
           git push origin main
+
+      # Despues del commit, para que el ledger se guarde aunque esto falle.
+      # Rojo = una liga no bajo, un equipo sin alias o un archivo congelado
+      # (partidos jugados sin marcador). GitHub manda el correo del fallo.
+      - name: Alarma de la fuente
+        run: python scripts/04_predict.py --alarma

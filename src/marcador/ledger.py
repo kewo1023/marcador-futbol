@@ -70,7 +70,11 @@ FIXTURE_FIELDS = ["match_id", "match_date", "kickoff_utc", "home_team",
 # cuantos sin hora. file_age_hours: cuanto llevaba el archivo sin regenerarse.
 # error: que fallo al bajar, si algo. unknown_teams: nombres sin alias.
 HEALTH_FIELDS = ["checked_at", "league", "upcoming", "unconfirmed",
-                 "file_last_date", "file_age_hours", "error", "unknown_teams"]
+                 "file_last_date", "file_age_hours", "error", "unknown_teams",
+                 "overdue"]
+# overdue: partidos del archivo de fixtures jugados hace mas de
+# FIXTURES_OVERDUE_HOURS y todavia sin marcador. Vacio en filas anteriores al
+# 2026-12-08, cuando se empezo a medir.
 # La fuente de resultados. played: partidos con resultado en el archivo de la
 # temporada. file_last_date: la fecha del ultimo partido con resultado, o sea
 # hasta donde llega la fuente. file_age_hours: cuanto llevaba el archivo sin
