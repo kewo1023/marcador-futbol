@@ -13,17 +13,20 @@ cae en uno solo:
 
     28/34  Space Grotesk 600   titulo de pagina (st.title) y valor de metrica
                                (este en Inter 600: es un dato, no un titulo)
-    20/26  Space Grotesk 600   seccion (st.subheader), con filete y aire arriba
+    20/26  Space Grotesk 600   seccion (etiqueta del st.expander que abre
+                               section() en app.py), con filete entre secciones
     16/24  Space Grotesk 500   bloque dentro de una seccion ("#### ...")
-    16/24  Inter 400           cuerpo, avisos
+    16/24  Inter 400           cuerpo, avisos, y el veredicto en cursiva que
+                               sigue al nombre de la seccion (en secundario)
     14/20  Inter 400           explicacion (st.caption), en texto secundario
     14/20  Space Grotesk 500   etiqueta de metrica, en texto secundario
     12/16  —                   reservado; solo lo usa la marca de agua
 
 Lo que separa niveles es el tamaño y el aire, nunca el color: el texto
 secundario es para lo que se lee despues, no para lo que importa menos.
-Una seccion nueva lleva st.subheader; un titulo hecho con "**negrita**"
-no entra en la jerarquia y se pierde al escanear la pagina.
+Una seccion nueva se registra en SECTIONS de app.py y se abre con
+section(); un titulo hecho con "**negrita**" no entra en la jerarquia y se
+pierde al escanear la pagina. El orden de las secciones es la regla 14.
 
 Los colores salen de TOKENS y se resuelven con light-dark(): Streamlit marca
 color-scheme en la raiz de la app, asi que el modo lo decide el mismo tema
@@ -89,6 +92,39 @@ CSS = f"""<style>
   border-top: 1px solid var(--brand-border);
 }}
 [data-testid="stHeading"] h3 {{ line-height: 26px; padding: 0; }}
+
+/* Seccion plegable: la etiqueta del expander es el titulo de seccion,
+   20/26 Space Grotesk 600. Sin caja: cada seccion se separa de la
+   siguiente por un filete, como antes el subheader, para que la pagina
+   cerrada se lea como una lista y no como un mosaico de tarjetas. */
+[data-testid="stExpander"] details {{
+  border: none;
+  border-bottom: 1px solid var(--brand-border);
+  border-radius: 0;
+  background: transparent;
+}}
+[data-testid="stExpander"] summary {{
+  padding: 16px 0;
+}}
+[data-testid="stExpander"] summary [data-testid="stMarkdownContainer"] p {{
+  font-family: var(--brand-display);
+  font-weight: 600;
+  font-size: 20px;
+  line-height: 26px;
+  color: var(--brand-text);
+}}
+/* El veredicto que sigue al nombre: un paso abajo (cuerpo, 16 Inter 400)
+   en texto secundario. Se escribe en cursiva en el label solo para poder
+   alcanzarlo desde aqui; se muestra recto. */
+[data-testid="stExpander"] summary [data-testid="stMarkdownContainer"] em {{
+  font-family: 'Inter', sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  font-size: 16px;
+  color: var(--brand-text-secondary);
+}}
+[data-testid="stExpander"] details > div {{ padding: 0 0 24px; }}
+.stElementContainer:has(> [data-testid="stExpander"]) {{ margin: 0; }}
 
 /* Bloque dentro de una seccion: 16/24, Space Grotesk 500. */
 .stElementContainer:has(> [data-testid="stHeading"] h4),

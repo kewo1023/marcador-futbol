@@ -173,8 +173,9 @@ El tablero es largo y se escanea antes de leerse. La escala tiene cinco
 pasos (28 / 20 / 16 / 14 / 12) y no se amplía:
 
 - `st.title` — la página, una vez.
-- `st.subheader` — cada sección. Lleva filete y aire arriba; es lo que se
-  ve al bajar rápido.
+- Sección — la etiqueta del desplegable que abre `section()` en
+  `dashboard/app.py`. Se ve en 20 y lleva filete; es lo que se ve al bajar
+  rápido. El veredicto que la sigue (`· _…_`) baja al cuerpo, en secundario.
 - `st.markdown("#### …")` — un bloque dentro de una sección (una tabla con
   nombre propio, una tarjeta). **Nunca `**negrita**` como título**: no entra
   en la jerarquía y se pierde.
@@ -188,6 +189,44 @@ colores, fuentes y escala viven en `.streamlit/config.toml` y en
 no lleva un hex propio. Los dos archivos piden **Reboot app** al cambiar
 (regla 9). La marca de agua va al final de la página, nunca fija: fija
 pasaría sobre las tablas.
+
+## Regla 14 — El tablero se ordena por lo que decide, y cerrado se lee igual
+
+El orden de la página no es el del código. Vive en `SECTIONS`, al principio
+de `dashboard/app.py`, y cada sección reserva su lugar al arrancar aunque se
+calcule mucho después.
+
+1. **Arriba, fuera de toda sección, solo lo que exige que una persona haga
+   algo**: un Reboot pendiente, la última corrida de una fuente con error,
+   un nombre sin alias, jugados sin marcador. Va en `ALERTS`. Si no hay
+   nada, no se ve nada. Lo informativo (un parón, partidos esperando
+   resultado, problemas ya pasados del historial) no sube.
+2. **Toda sección empieza cerrada.** Ninguna se abre por defecto, ni
+   siquiera la primera: lo que se ve al cargar es la lista.
+3. **La etiqueta lleva el veredicto en una línea**: nombre de la sección y,
+   después de `·`, lo que diría alguien que ya la abrió (el log-loss contra
+   el mercado, los semáforos, cuántos por jugar, si la fuente está sana). El
+   tablero cerrado tiene que poder leerse de arriba abajo sin abrir nada. El
+   veredicto se calcula **antes** de abrir la sección; si para tenerlo hay
+   que mover cálculo fuera del bloque, se mueve.
+4. **Tres franjas, en este orden**, y dentro de cada una de lo que decide a
+   lo que respalda:
+   - *Qué pasa ahora y qué hacer*: Estado en vivo, Tablero de decisión,
+     Próximos partidos.
+   - *Cómo le fue al modelo*: Partidos ya jugados, los mercados over/under,
+     Calibración.
+   - *Por qué confiar en lo de arriba*: Campeón y desafíos, Dónde pierde
+     contra el mercado, la salud de las dos fuentes, Otros mercados,
+     Referencia del backtest.
+5. **Dentro de una sección**: veredicto (métricas o semáforo) → tabla →
+   detalle en `st.caption`. En una tabla, lo que decide va a la izquierda:
+   en un celular se corta por la derecha.
+6. **Una sección nueva entra en una franja**, en `SECTIONS`, y se dice en
+   el commit por qué va en ese lugar. No se agrega donde caiga en el código
+   ni con `st.subheader` suelto.
+7. **Un aviso dentro de una sección es `st.info` o `st.caption`, nunca
+   `st.warning`.** El amarillo es de la cabecera; si dentro de una sección
+   cerrada hubiera algo que exige acción, no se vería.
 
 ## Convenciones de código
 
