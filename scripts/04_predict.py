@@ -74,15 +74,26 @@ def report_source(snap, today, dry=False):
             "file_age_hours": (f"{h['age_hours']:.1f}" if h.get("age_hours") is not None else ""),
             "error": snap.errors.get(lg, ""),
             "unknown_teams": "|".join(unknown_by_lg.get(lg, [])),
-            "overdue": len(h["overdue"]) if "overdue" in h else ""})
+            "overdue": len(h["overdue"]) if "overdue" in h else "",
+            "fallback": (h.get("fallback") or
+                         (f"fallo: {snap.fallback_errors[lg]}"
+                          if lg in snap.fallback_errors else ""))})
     if not dry:
         ledger.append_health(health_rows)
-    print(f"Fuente de fixtures: fixturedownload.com · {len(snap.files)} de "
-          f"{len(LEAGUES)} ligas bajadas · ventana de {FIXTURES_LOOKAHEAD_DAYS} dias")
+    print(f"Fuente de fixtures: {fixtures.PRIMARY} · "
+          f"{len(LEAGUES) - len(snap.errors)} de {len(LEAGUES)} ligas bajadas · "
+          f"ventana de {FIXTURES_LOOKAHEAD_DAYS} dias")
     for lg in LEAGUES:
         etiqueta = league_label(lg)
         if lg in snap.errors:
             print(f"  {etiqueta:16} ERROR al bajar: {snap.errors[lg]}")
+        if lg in snap.fallback:
+            print(f"  {etiqueta:16} RESPALDO: {snap.fallback[lg]}; se predice con "
+                  f"{fixtures.FALLBACK}")
+        elif lg in snap.fallback_errors:
+            print(f"  {etiqueta:16} SIN RESPALDO ({snap.fallback_errors[lg]}): "
+                  "sus partidos pueden quedar sin prediccion")
+        if lg not in salud:
             continue
         h = salud[lg]
         edad = f"{h['age_hours']:.0f} h" if h["age_hours"] is not None else "?"
@@ -102,8 +113,12 @@ def report_source(snap, today, dry=False):
         for lg, name in snap.unknown:
             print(f"    {lg}: {name!r}  -> agregar a src/marcador/aliases.py")
         print("  05_score.py los va a reportar en missed.csv cuando se jueguen.")
-    return (bool(snap.errors) or bool(snap.unknown)
-            or any(salud[lg]["overdue"] for lg in salud))
+    # Una liga rota que el respaldo cubre no impide confiar en "no hay
+    # partidos": sus partidos salen de la API.
+    return (any(lg not in snap.fallback for lg in snap.errors)
+            or bool(snap.unknown)
+            or any(salud[lg]["overdue"] and lg not in snap.fallback
+                   for lg in salud))
 
 
 def check_alarm():
@@ -111,21 +126,34 @@ def check_alarm():
 
     Corre como paso aparte del workflow, DESPUES del commit: si esto fallara
     dentro de main(), el job se cortaria antes de guardar el ledger. Sale con
-    1 si alguna liga no bajo, trae equipos sin alias o tiene partidos jugados
-    sin marcador; el job queda en rojo y GitHub avisa. Antes de esto, un
-    nombre sin alias (Troyes, 2026-12-06) o un archivo congelado (Premier,
-    octubre a diciembre) solo quedaban en un log que nadie leia.
+    1 si alguna liga trae equipos sin alias, o no bajo o tiene partidos
+    jugados sin marcador y el respaldo (football-data.org) no la cubrio; el
+    job queda en rojo y GitHub avisa. Antes de esto, un nombre sin alias
+    (Troyes, 2026-12-06) o un archivo congelado (Premier, octubre a
+    diciembre) solo quedaban en un log que nadie leia.
     """
     rows = ledger.read_health()
     if not rows:
         print("Sin filas en source_health.csv: nada que revisar.")
         return 0
     last = max(r["checked_at"] for r in rows)
-    bad = []
+    bad, covered = [], []
     for r in rows:
         if r["checked_at"] != last:
             continue
         lg = league_label(r["league"])
+        fb = r.get("fallback") or ""
+        # Cubierta por el respaldo: la fuente principal sigue rota, pero sus
+        # partidos se predicen. Se dice y no pone el job en rojo; lo rojo es
+        # lo que cuesta predicciones.
+        if fb and not fb.startswith("fallo"):
+            covered.append(f"{lg}: {fb}, cubierta por {fixtures.FALLBACK}")
+            if r.get("unknown_teams"):
+                bad.append(f"{lg}: sin alias {r['unknown_teams']!r} -> "
+                           "src/marcador/aliases.py; sus partidos no se predicen")
+            continue
+        if fb:
+            bad.append(f"{lg}: el respaldo tampoco sirvio ({fb})")
         if r.get("error"):
             bad.append(f"{lg}: no bajo ({r['error']})")
         if r.get("unknown_teams"):
@@ -135,8 +163,10 @@ def check_alarm():
             bad.append(f"{lg}: {r['overdue']} partidos jugados sin marcador "
                        "en el archivo: la fuente parece congelada y las "
                        "fechas cambiadas no llegan")
+    for c in covered:
+        print(f"  AVISO {c}")
     if not bad:
-        print(f"Fuente de fixtures sana en la corrida {last}.")
+        print(f"Fuente de fixtures sin partidos en riesgo en la corrida {last}.")
         return 0
     print(f"ALARMA en la corrida {last}:")
     for b in bad:
@@ -217,7 +247,7 @@ def report_calendar(snap, today, dry=False):
     igual que una fuente rota.
     """
     rows = fixtures.calendar_rows(snap, computed_at=ledger.now_iso())
-    if snap.errors:
+    if set(snap.errors) - set(snap.fallback):
         # Con una liga sin bajar, reescribir borraria sus parones hasta la
         # proxima corrida. Se conserva el ultimo calendario completo.
         rows = ledger.read_calendar() or rows

@@ -941,9 +941,11 @@ if not health.empty:
     h = health.copy()
     # overdue existe desde el 2026-12-08; antes la columna no esta (regla 9:
     # el ledger puede ir por delante o por detras del codigo desplegado).
-    if "overdue" not in h:
-        h["overdue"] = ""
-    h["overdue"] = h["overdue"].fillna("")
+    # fallback, desde el 2026-12-08 (tarde): la liga se leyo de la API.
+    for col in ("overdue", "fallback"):
+        if col not in h:
+            h[col] = ""
+        h[col] = h[col].fillna("")
     h["checked_at"] = h["checked_at"].str[:16].str.replace("T", " ")
     h["file_age_hours"] = pd.to_numeric(h["file_age_hours"], errors="coerce")
     last = h["checked_at"].max()
@@ -953,7 +955,15 @@ if not health.empty:
 
     # Una corrida con problema en el historial es contexto; uno en la ULTIMA
     # corrida es algo que hay que arreglar, y sube arriba de las secciones.
-    now_bad = problems[problems["checked_at"] == last]
+    # Una liga rota que el respaldo cubre no cuesta predicciones: no sube a
+    # la cabecera (regla 14), se dice en la etiqueta. Un nombre sin alias si
+    # sube aunque haya respaldo: ese partido no se predice con ninguna fuente.
+    covered = latest[(latest["fallback"] != "")
+                     & ~latest["fallback"].str.startswith("fallo")]
+    now_bad = problems[(problems["checked_at"] == last)
+                       & (~problems["league"].isin(covered["league"])
+                          | (problems["unknown_teams"] != ""))]
+    covered_txt = ", ".join(LEAGUES.get(c, c) for c in covered["league"])
     if not now_bad.empty:
         ALERTS.warning("**Fuente de fixtures:** la última corrida tiene "
                        f"{len(now_bad)} {'liga' if len(now_bad) == 1 else 'ligas'} con error, nombre sin alias o "
@@ -961,7 +971,8 @@ if not health.empty:
                        "de fixtures».")
     with section("salud_fixtures",
                  f"última corrida {last} UTC · "
-                 + ("sin problemas" if now_bad.empty else f"{len(now_bad)} {'liga' if len(now_bad) == 1 else 'ligas'} con problema")):
+                 + ("sin problemas" if now_bad.empty else f"{len(now_bad)} {'liga' if len(now_bad) == 1 else 'ligas'} con problema")
+                 + (f" · {covered_txt} por respaldo" if covered_txt else "")):
         st.caption("Una fila por corrida y liga, desde el ledger. `sin hora` son "
                    "partidos en la ventana cuya hora la liga aún no confirmó; "
                    "`archivo hace` es cuánto llevaba el archivo sin regenerarse. "
@@ -969,7 +980,10 @@ if not health.empty:
                    "predijo. `jugados sin marcador` cuenta partidos de las dos "
                    "últimas semanas jugados hace más de 48 h que el archivo aún "
                    "no cierra: si no es cero, la fuente está congelada y un "
-                   "cambio de fecha no va a llegar.")
+                   "cambio de fecha no va a llegar. `respaldo` dice por qué esa "
+                   "liga se leyó de football-data.org en vez de la fuente "
+                   "principal: sus partidos se predicen igual, pero la fuente "
+                   "principal sigue rota.")
         c1, c2, c3 = st.columns(3)
         c1.metric("Corridas registradas", h["checked_at"].nunique())
         c2.metric("Última", last + " UTC")
@@ -980,10 +994,11 @@ if not health.empty:
                                        "file_last_date": "archivo hasta",
                                        "file_age_hours": "archivo hace (h)",
                                        "unknown_teams": "sin alias",
-                                       "overdue": "jugados sin marcador"})
+                                       "overdue": "jugados sin marcador",
+                                       "fallback": "respaldo"})
                 [["liga", "en ventana", "sin hora", "archivo hasta",
-                  "archivo hace (h)", "jugados sin marcador", "error",
-                  "sin alias"]])
+                  "archivo hace (h)", "jugados sin marcador", "respaldo",
+                  "error", "sin alias"]])
         view["liga"] = view["liga"].map(lambda c: LEAGUES.get(c, c))
         st.dataframe(view, use_container_width=True, hide_index=True)
         if not problems.empty:
