@@ -317,7 +317,10 @@ def main():
     # Cada mercado lleva su propia lista de pendientes, porque cada uno firma
     # con su propio model_version: un partido puede tener el 1X2 emitido y las
     # tarjetas no (los 43 del primer lote, por ejemplo).
-    ou_version = {k: live_markets.market_version(cfg, k) for k in LIVE_MARKETS}
+    # Los over/under firman con SU motor (live_markets.ENGINE), no con el del
+    # campeon del 1X2: una promocion del 1X2 no les cambia nada.
+    ou_cfg = live_markets.ENGINE
+    ou_version = {k: live_markets.market_version(ou_cfg, k) for k in LIVE_MARKETS}
     todo_by_league, in_window = {}, []
     todo_ou = {k: {} for k in LIVE_MARKETS}       # mercado -> liga -> fixtures
     already_1x2 = ledger.predicted_matches(version)
@@ -446,7 +449,7 @@ def main():
         lines = LIVE_MARKETS[key]["lines"]
         label = BY_KEY[key].label.lower()
         for league, todo in by_league.items():
-            rows, info = live_markets.predict(con, league, key, todo, cfg, now)
+            rows, info = live_markets.predict(con, league, key, todo, ou_cfg, now)
             if info is None:
                 print(f"\n  {league_label(league)}: sin historial de {label}, "
                       f"no se emite este mercado.")
@@ -481,7 +484,7 @@ def main():
         if not rows:
             continue
         register_model(con, ou_version[key], "dixon-coles",
-                       params={**cfg.to_dict(), "use_rho": BY_KEY[key].use_rho,
+                       params={**ou_cfg.to_dict(), "use_rho": BY_KEY[key].use_rho,
                                "shrink": LIVE_MARKETS[key]},
                        notes=f"{BY_KEY[key].label} en vivo; w de 12_markets_multi (5 ligas)")
     if any(ou_rows.values()):

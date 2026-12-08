@@ -17,8 +17,9 @@ from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "src"))
 
-from marcador import (db, ingest, ledger, live_markets, results_api,  # noqa: E402
-                      scoring)
+from marcador import (db, ingest, ledger, live_markets, promotion,  # noqa: E402
+                      results_api, scoring)
+from marcador.config import LIVE_MARKETS                    # noqa: E402
 from marcador.baseline import MARKET_1X2, OUTCOMES, market_probs  # noqa: E402
 from marcador.markets import ou_market_probs               # noqa: E402
 from marcador.config import (BASE_MODEL_VERSION, CURRENT_SEASON,  # noqa: E402
@@ -257,6 +258,20 @@ def score_live():
     # sobre exactamente el subconjunto de cada referencia: 'live@close' y
     # 'live@pre'. El dashboard compara 'live@close' con el cierre y
     # 'live@pre' con el pre-partido, mismos partidos a los dos lados.
+    #
+    # Las filas del MERCADO son una por mercado, y tienen que salir de los
+    # partidos de UN modelo. Hasta 2026-12 salian del ultimo modelo que
+    # recorria el bucle: con un solo modelo por mercado daba igual, pero tras
+    # una promocion conviven dos versiones y «mismos partidos» dejaba de ser
+    # cierto entre la fila del mercado y la del modelo que muestra el
+    # dashboard. Ahora salen del modelo en produccion; si todavia no tiene
+    # nada evaluado, del que mas partidos tenga.
+    champ = promotion.read_champion()
+    production = set()
+    if champ:
+        production = {champ["raw"]["model_version"]} | {
+            live_markets.market_version(live_markets.ENGINE, k) for k in LIVE_MARKETS}
+    ref_candidates = {}            # mercado -> [(es_produccion, n, mk, mp)]
     for (model_version, market, eval_set), matches in list(by_key.items()):
         if model_version in (MARKET_REFERENCE, MARKET_PRE_REFERENCE,
                              BASE_MODEL_VERSION) or eval_set != "live":
@@ -275,11 +290,19 @@ def score_live():
                 mp[mid] = {"probs": ref_pre, "actual": m["actual"]}
                 at_pre[mid] = m
         if mk:
-            by_key[(MARKET_REFERENCE, market, "live")] = mk
             by_key[(model_version, market, "live@close")] = at_close
         if mp:
-            by_key[(MARKET_PRE_REFERENCE, market, "live")] = mp
             by_key[(model_version, market, "live@pre")] = at_pre
+        if mk or mp:
+            ref_candidates.setdefault(market, []).append(
+                (model_version in production, len(mk), mk, mp))
+    for market, cands in ref_candidates.items():
+        close = max(cands, key=lambda c: (c[0] and bool(c[2]), len(c[2])))[2]
+        pre = max(cands, key=lambda c: (c[0] and bool(c[3]), len(c[3])))[3]
+        if close:
+            by_key[(MARKET_REFERENCE, market, "live")] = close
+        if pre:
+            by_key[(MARKET_PRE_REFERENCE, market, "live")] = pre
 
     out = []
     for (model_version, market, eval_set), matches in by_key.items():

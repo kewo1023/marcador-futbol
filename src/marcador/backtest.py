@@ -189,3 +189,82 @@ def evaluate_config_multi(con, leagues, target_seasons, cfg: ModelConfig,
         if progress:
             progress(league, len(li), sum(ll) / len(ll) if ll else float("nan"))
     return ids, losses, per_league
+
+
+def evaluate_with_layer_multi(con, leagues, target_seasons, cfg: ModelConfig,
+                              spec):
+    """Como evaluate_config_multi, pero con la capa de recalibracion encima.
+
+    POR QUE EXISTE. Hasta el 2026-12 el gate semanal evaluaba al campeon con
+    evaluate_config_multi, o sea SIN la capa que lleva en produccion: comparaba
+    un motor contra otro motor y no lo que de verdad emite las predicciones.
+    Ademas, si el retador hubiera ganado, la promocion habria borrado la capa
+    de champion.json sin que nadie lo notara.
+
+    `spec` es el bloque "recalibration" de champion.json. La receta de la capa
+    (lam, ventana, features, temporadas de entrenamiento) es parte de la
+    configuracion del campeon, asi que campeon y retador se evaluan con la
+    MISMA receta y solo cambia el motor que va debajo. Es la regla de la F4
+    —se comparan configuraciones, no ajustes— llevada a la capa.
+
+    Walk-forward por temporada, igual que 10_recalibrate.py cuando la capa se
+    promovio: para predecir la temporada S la capa se entrena solo con las
+    temporadas de la receta anteriores a S. Ninguna temporada se usa para
+    entrenar la capa que la predice (regla 4).
+    """
+    import math
+    import numpy as np
+    from . import recalibration
+
+    features = spec.get("features") or recalibration.FEATURES
+    window = int(spec.get("window", 10))
+    lam = float(spec["lam"])
+    train_pool = list(spec.get("train_seasons") or [])
+    seasons = sorted(set(train_pool) | set(target_seasons))
+    y_idx = {o: i for i, o in enumerate(recalibration.OUTCOMES)}
+
+    feats, actual, probs, order, league_of = {}, {}, {}, [], {}
+    for league in leagues:
+        rows = con.execute(
+            """SELECT match_id, match_date, season, home_team, away_team, ftr,
+                      fthg, ftag, hs, "as", hst, ast, hc, ac
+               FROM matches WHERE league = ? AND ftr IS NOT NULL
+               ORDER BY match_date, home_team""", (league,)).fetchall()
+        feats.update(recalibration.rolling_features(rows, window))
+        ms = load_matches(con, league)
+        preds, _, _ = walk_forward(ms, seasons, cfg)
+        probs.update({mid: p for mid, p, _ in preds})
+        for m in ms:
+            if m["season"] in seasons and m["id"] in probs:
+                order.append(m)
+                actual[m["id"]] = m["ftr"]
+                league_of[m["id"]] = league
+    order.sort(key=lambda m: (m["season"], m["date"]))
+
+    def block(season_list):
+        return [m["id"] for m in order if m["season"] in season_list]
+
+    ids, losses = [], []
+    per_league = {lg: ([], []) for lg in leagues}
+    for season in sorted(target_seasons):
+        tr_ids = block([s for s in train_pool if s < season])
+        te_ids = block([season])
+        if not te_ids:
+            continue
+        if not tr_ids:
+            raise ValueError(f"La capa no tiene temporadas anteriores a {season} "
+                             f"para entrenarse: revisar train_seasons")
+        Xtr, otr, mu, sd = recalibration.design_matrix(
+            tr_ids, probs, feats, features=features)
+        b = recalibration.fit(Xtr, otr, np.array([y_idx[actual[i]] for i in tr_ids]),
+                              lam)
+        Xte, ote, _, _ = recalibration.design_matrix(
+            te_ids, probs, feats, mu, sd, features=features)
+        out = recalibration.predict(b, Xte, ote)
+        for i, row in zip(te_ids, out):
+            loss = -math.log(max(float(row[y_idx[actual[i]]]), 1e-15))
+            ids.append(i)
+            losses.append(loss)
+            per_league[league_of[i]][0].append(i)
+            per_league[league_of[i]][1].append(loss)
+    return ids, losses, per_league
