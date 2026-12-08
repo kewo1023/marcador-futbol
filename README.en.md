@@ -684,6 +684,16 @@ measured against the base alone. `results.csv` stores `sot`, the match total.
 With this, all the Phase 5 markets that beat the base on five leagues are live
 except corners, the weakest signal.
 
+**Since 2026-12 cards and shots blend toward the season's base rate**, not the
+whole history's. Their level moves between seasons (Serie A yellows per match
+fell from 4.5 to 3.2 in five seasons) and the all-history rate takes years to
+notice. `scripts/17_ou_base.py` tests "current season + 50 matches of prior"
+with a single `k` chosen on the tuning block and a per-match paired bootstrap:
+on 2425–2627, cards **−0.0084** [−0.0126, −0.0043] and shots on target
+**−0.0038** [−0.0065, −0.0010]; goals **+0.0000** [−0.0006, +0.0006], so goals
+stays as it was. Cards now signs `w-5l-t50` and shots `sot-w-5l-t50`. The
+`base-freq-v1` reference doesn't change: a model name can't change meaning.
+
 ### On the Streamlit Cloud deployment
 
 Every push to `main` redeploys on its own, but **without restarting the Python
@@ -730,6 +740,7 @@ python3 -m venv .venv && ./.venv/bin/pip install -r requirements.txt
 ./.venv/bin/python scripts/11_diagnose_multi.py      # the diagnostic on 5 leagues, with intervals
 ./.venv/bin/python scripts/12_markets_multi.py       # the 4 markets on 5 leagues, re-tunes w
 ./.venv/bin/python scripts/13_draws.py --dry-run     # the draws attack, against the gate
+./.venv/bin/python scripts/17_ou_base.py             # season base rate for over/under
 ./.venv/bin/streamlit run dashboard/app.py           # dashboard on localhost:8501
 ```
 

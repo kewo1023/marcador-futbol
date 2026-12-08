@@ -268,7 +268,12 @@ LIVE_MARKETS = {
     "tarjetas": {
         "lines": (2.5, 3.5, 4.5),
         "w": {2.5: 0.7, 3.5: 0.6, 4.5: 0.6},
-        "version_suffix": "w-5l",
+        # La base del blend es la temporada en curso con 50 partidos de
+        # prior (todo lo anterior), no el historial entero: 17_ou_base.py,
+        # -0.0084 [-0.0126, -0.0043] por partido en 2425-2627. Cambia el
+        # nombre (w-5l -> w-5l-t50) porque cambia el modelo (regla 3).
+        "season_prior_k": 50,
+        "version_suffix": "w-5l-t50",
     },
     # Goles over/under, SOLO la linea 2.5, y por una razon distinta a la de
     # tarjetas: es el unico mercado nuevo con cuota de cierre en la fuente.
@@ -283,6 +288,9 @@ LIVE_MARKETS = {
     "goles": {
         "lines": (2.5,),
         "w": {2.5: 0.7},
+        # Sin season_prior_k a proposito: en goles la base de temporada no
+        # cambia nada (+0.0000 [-0.0006, +0.0006], 17_ou_base.py). El sesgo
+        # de nivel de la 2627 viene del modelo crudo, no de la base.
         "version_suffix": "goles-w-5l",
     },
     # Tiros a puerta: el segundo mercado de mayor ganancia sobre la base en
@@ -291,7 +299,9 @@ LIVE_MARKETS = {
     "tiros_puerta": {
         "lines": (7.5, 8.5, 9.5),
         "w": {7.5: 0.6, 8.5: 0.7, 9.5: 0.7},
-        "version_suffix": "sot-w-5l",
+        # Misma base de temporada que tarjetas: -0.0038 [-0.0065, -0.0010].
+        "season_prior_k": 50,
+        "version_suffix": "sot-w-5l-t50",
     },
 }
 BASE_MODEL_VERSION = "base-freq-v1"
