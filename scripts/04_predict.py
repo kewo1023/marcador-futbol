@@ -404,6 +404,15 @@ def main():
     todo_ou = {k: {} for k in LIVE_MARKETS}       # mercado -> liga -> fixtures
     already_1x2 = ledger.predicted_matches(version)
     already_ou = {k: ledger.predicted_matches(v) for k, v in ou_version.items()}
+    # La base (base-freq-v1) firma igual para todas las versiones del modelo.
+    # Cuando un mercado estrena version (w-5l -> w-5l-t50, 2026-12-08), sus
+    # partidos ya predichos vuelven a la lista de pendientes para la version
+    # nueva, y la base se recalcularia con un corte posterior: otra
+    # probabilidad para una fila que ya existe, y append_predictions aborta la
+    # corrida entera (INMUTABILIDAD VIOLADA, 2026-12-09). La base ya emitida
+    # se queda como esta; solo se emite para lo que aun no la tiene.
+    base_done = {(r["match_id"], r["market"]) for r in ledger.read_predictions()
+                 if r["model_version"] == BASE_MODEL_VERSION}
     for league in LEAGUES:
         pend = pending_fixtures(con, today, league)
         in_window += pend
@@ -529,6 +538,9 @@ def main():
         label = BY_KEY[key].label.lower()
         for league, todo in by_league.items():
             rows, info = live_markets.predict(con, league, key, todo, ou_cfg, now)
+            rows = [r for r in rows
+                    if r["model_version"] != BASE_MODEL_VERSION
+                    or (r["match_id"], r["market"]) not in base_done]
             if info is None:
                 print(f"\n  {league_label(league)}: sin historial de {label}, "
                       f"no se emite este mercado.")
