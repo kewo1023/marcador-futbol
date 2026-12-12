@@ -505,3 +505,13 @@ I1_2026-12-07_Fiorentina_Cagliari,2026-12-07,Fiorentina,Cagliari,3,1,H,0.556772,
 I1_2026-12-07_Venezia_Sassuolo,2026-12-07,Venezia,Sassuolo,2,1,H,0.422167,0.282713,0.295120,0.510695,0.489305,7,11,2026-12-08T13:45:14+00:00,api,2026-12-08T13:45:14+00:00
 SP1_2026-12-07_Sevilla_Malaga,2026-12-07,Sevilla,Malaga,6,1,H,0.657498,0.200902,0.141600,0.586563,0.413437,5,10,2026-12-08T13:45:14+00:00,api,2026-12-08T13:45:14+00:00
 SP1_2026-12-09_Vallecano_Ath-Bilbao,2026-12-09,Vallecano,Ath Bilbao,0,5,A,,,,,,,,2026-12-10T17:23:51+00:00,api,
+D1_2026-12-12_Dortmund_Augsburg,2026-12-12,Dortmund,Augsburg,4,2,H,,,,,,,,2026-12-12T17:28:58+00:00,api,
+D1_2026-12-12_FC-Koln_RB-Leipzig,2026-12-12,FC Koln,RB Leipzig,4,1,H,,,,,,,,2026-12-12T17:28:58+00:00,api,
+D1_2026-12-12_Paderborn_Elversberg,2026-12-12,Paderborn,Elversberg,1,4,A,,,,,,,,2026-12-12T17:28:58+00:00,api,
+D1_2026-12-12_Stuttgart_Union-Berlin,2026-12-12,Stuttgart,Union Berlin,2,1,H,,,,,,,,2026-12-12T17:28:58+00:00,api,
+E0_2026-12-12_Fulham_Brentford,2026-12-12,Fulham,Brentford,0,2,A,,,,,,,,2026-12-12T17:28:58+00:00,api,
+E0_2026-12-12_Ipswich_Newcastle,2026-12-12,Ipswich,Newcastle,0,3,A,,,,,,,,2026-12-12T17:28:58+00:00,api,
+E0_2026-12-12_Liverpool_Leeds,2026-12-12,Liverpool,Leeds,0,0,D,,,,,,,,2026-12-12T17:28:58+00:00,api,
+I1_2026-12-12_Cagliari_Venezia,2026-12-12,Cagliari,Venezia,0,0,D,,,,,,,,2026-12-12T17:28:58+00:00,api,
+SP1_2026-12-12_Levante_Alaves,2026-12-12,Levante,Alaves,3,3,D,,,,,,,,2026-12-12T17:28:58+00:00,api,
+SP1_2026-12-12_Villarreal_Vallecano,2026-12-12,Villarreal,Vallecano,2,0,H,,,,,,,,2026-12-12T17:28:58+00:00,api,
