@@ -1,8 +1,8 @@
 {
-  "model_version": "dc-xi0020-reg002-rho+recal1000",
+  "model_version": "dc-xi0015-reg005-rho+recal1000",
   "config": {
-    "xi": 0.002,
-    "reg": 0.002,
+    "xi": 0.0015,
+    "reg": 0.005,
     "use_rho": true,
     "refit_days": 7
   },
@@ -28,7 +28,7 @@
       "2627"
     ]
   },
-  "promoted_at": "2026-09-10T02:57:43+00:00",
-  "promoted_because": "gana por 0.0033 de log-loss y el intervalo 95% [-0.0054, -0.0011] no cruza cero",
-  "previous": "dc-xi0020-reg002-rho"
+  "promoted_at": "2026-12-14T23:57:11+00:00",
+  "promoted_because": "gana por 0.0019 de log-loss y el intervalo 95% [-0.0032, -0.0006] no cruza cero",
+  "previous": "dc-xi0020-reg002-rho+recal1000"
 }
