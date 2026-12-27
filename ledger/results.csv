@@ -592,3 +592,10 @@ SP1_2026-12-20_La-Coruna_Real-Madrid,2026-12-20,La Coruna,Real Madrid,0,3,A,0.08
 SP1_2026-12-20_Vallecano_Malaga,2026-12-20,Vallecano,Malaga,3,2,H,0.630647,0.211160,0.158193,0.591731,0.408269,5,12,2026-12-21T09:51:11+00:00,api,2026-12-22T09:39:43+00:00
 E0_2026-12-21_Chelsea_Aston-Villa,2026-12-21,Chelsea,Aston Villa,0,2,A,0.468833,0.254004,0.277163,0.608142,0.391858,7,8,2026-12-22T09:39:43+00:00,api,2026-12-22T09:39:43+00:00
 SP1_2026-12-21_Ath-Bilbao_Betis,2026-12-21,Ath Bilbao,Betis,2,1,H,0.508302,0.246813,0.244885,0.603581,0.396419,4,8,2026-12-22T09:39:43+00:00,api,2026-12-22T09:39:43+00:00
+E0_2026-12-26_Aston-Villa_Leeds,2026-12-26,Aston Villa,Leeds,2,0,H,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Everton_Sunderland,2026-12-26,Everton,Sunderland,0,2,A,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Fulham_Brighton,2026-12-26,Fulham,Brighton,0,4,A,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Hull_Liverpool,2026-12-26,Hull,Liverpool,1,1,D,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Ipswich_Brentford,2026-12-26,Ipswich,Brentford,0,0,D,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Newcastle_Man-City,2026-12-26,Newcastle,Man City,1,2,A,,,,,,,,2026-12-27T09:35:14+00:00,api,
+E0_2026-12-26_Tottenham_Bournemouth,2026-12-26,Tottenham,Bournemouth,1,0,H,,,,,,,,2026-12-27T09:35:14+00:00,api,
